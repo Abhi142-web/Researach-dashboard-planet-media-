@@ -1,0 +1,2735 @@
+{
+ "generatedAt": "2026-12-05T18:29:18.847Z",
+ "today": "2026-12-05",
+ "currentMonth": "2026-12",
+ "months": [
+  "2026-10",
+  "2026-11"
+ ],
+ "org": "Planet Media",
+ "repo": "Abhi142-web/Researach-dashboard-planet-media-",
+ "rubric": [
+  {
+   "key": "relevance",
+   "label": "Relevance to our work"
+  },
+  {
+   "key": "feasibility",
+   "label": "Feasibility & cost"
+  },
+  {
+   "key": "evidence",
+   "label": "Evidence & sources"
+  },
+  {
+   "key": "impact",
+   "label": "Expected impact"
+  },
+  {
+   "key": "clarity",
+   "label": "Clarity of recommendation"
+  }
+ ],
+ "statusText": {
+  "planned": "Planned",
+  "open": "Open for research",
+  "under-review": "Under review",
+  "decided": "Decided",
+  "submitted": "Submitted – awaiting review",
+  "with-lead": "With team lead",
+  "forwarded": "Forwarded to management",
+  "not-forwarded": "Not forwarded",
+  "revision-required": "Revision required",
+  "approved": "Approved",
+  "combined": "Combined",
+  "keep-for-future": "Keep for future",
+  "no-action": "No action",
+  "disapproved": "Disapproved",
+  "data-collection": "Data collection",
+  "ready-for-build": "Ready for build",
+  "in-progress": "In progress",
+  "testing": "Testing",
+  "completed": "Completed",
+  "carried-forward": "Carried forward",
+  "new": "New",
+  "shortlisted": "Shortlisted",
+  "converted": "Converted to topic",
+  "parked": "Parked"
+ },
+ "departments": [
+  {
+   "code": "SEO",
+   "name": "SEO",
+   "members": 6,
+   "people": [
+    "Aswin Raj",
+    "Kukku Paul",
+    "Femin Anoj",
+    "Cinderella Peter",
+    "Bobin John",
+    "Adithya Unni"
+   ],
+   "team": [
+    {
+     "name": "Aswin Raj",
+     "email": true,
+     "github": "",
+     "lead": true
+    },
+    {
+     "name": "Kukku Paul",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Femin Anoj",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Cinderella Peter",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Bobin John",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Adithya Unni",
+     "email": true,
+     "github": "",
+     "lead": false
+    }
+   ],
+   "leads": [
+    "Aswin Raj"
+   ],
+   "topics": 2,
+   "planned": 2,
+   "submissions": 8,
+   "contributors": 6,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "SOC",
+   "name": "Social Media",
+   "members": 1,
+   "people": [
+    "Vedamalika PB"
+   ],
+   "team": [
+    {
+     "name": "Vedamalika PB",
+     "email": true,
+     "github": "",
+     "lead": true
+    }
+   ],
+   "leads": [
+    "Vedamalika PB"
+   ],
+   "topics": 2,
+   "planned": 2,
+   "submissions": 2,
+   "contributors": 1,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "ADS",
+   "name": "Paid Ads",
+   "members": 0,
+   "people": [],
+   "team": [],
+   "leads": [],
+   "topics": 1,
+   "planned": 2,
+   "submissions": 1,
+   "contributors": 1,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "WEB",
+   "name": "Website Development",
+   "members": 7,
+   "people": [
+    "Anupa Sebastian",
+    "Ragapriya G",
+    "Prabhakaran J",
+    "Aishwarya KS",
+    "Anjana KV",
+    "Albert Joseph",
+    "Siji Raju"
+   ],
+   "team": [
+    {
+     "name": "Anupa Sebastian",
+     "email": true,
+     "github": "",
+     "lead": true
+    },
+    {
+     "name": "Ragapriya G",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Prabhakaran J",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Aishwarya KS",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Anjana KV",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Albert Joseph",
+     "email": false,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Siji Raju",
+     "email": true,
+     "github": "",
+     "lead": false
+    }
+   ],
+   "leads": [
+    "Anupa Sebastian"
+   ],
+   "topics": 7,
+   "planned": 2,
+   "submissions": 7,
+   "contributors": 5,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "CRE",
+   "name": "Creative / Content",
+   "members": 2,
+   "people": [
+    "Sumesh Kumar",
+    "Bijina Eldhose"
+   ],
+   "team": [
+    {
+     "name": "Sumesh Kumar",
+     "email": true,
+     "github": "",
+     "lead": true
+    },
+    {
+     "name": "Bijina Eldhose",
+     "email": true,
+     "github": "",
+     "lead": false
+    }
+   ],
+   "leads": [
+    "Sumesh Kumar"
+   ],
+   "topics": 1,
+   "planned": 2,
+   "submissions": 2,
+   "contributors": 2,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "UX",
+   "name": "UI/UX",
+   "members": 2,
+   "people": [
+    "Anupa Sebastian",
+    "Aparna Visakh"
+   ],
+   "team": [
+    {
+     "name": "Anupa Sebastian",
+     "email": true,
+     "github": "",
+     "lead": true
+    },
+    {
+     "name": "Aparna Visakh",
+     "email": true,
+     "github": "",
+     "lead": false
+    }
+   ],
+   "leads": [
+    "Anupa Sebastian"
+   ],
+   "topics": 1,
+   "planned": 2,
+   "submissions": 1,
+   "contributors": 1,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "BIZ",
+   "name": "Business Solutions",
+   "members": 8,
+   "people": [
+    "Kenneth Joel",
+    "Sona Wilson",
+    "Binnu Krishna",
+    "Joyel Joshy",
+    "Lino Jose",
+    "Vyshnavi VT",
+    "Reshma Rajan",
+    "Athul Johny"
+   ],
+   "team": [
+    {
+     "name": "Kenneth Joel",
+     "email": true,
+     "github": "",
+     "lead": true
+    },
+    {
+     "name": "Sona Wilson",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Binnu Krishna",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Joyel Joshy",
+     "email": false,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Lino Jose",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Vyshnavi VT",
+     "email": false,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Reshma Rajan",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Athul Johny",
+     "email": true,
+     "github": "",
+     "lead": false
+    }
+   ],
+   "leads": [
+    "Kenneth Joel"
+   ],
+   "topics": 0,
+   "planned": 2,
+   "submissions": 0,
+   "contributors": 0,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "CLD",
+   "name": "Cloud & DevOps",
+   "members": 2,
+   "people": [
+    "Claire Bobby",
+    "Angel Joseph"
+   ],
+   "team": [
+    {
+     "name": "Claire Bobby",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Angel Joseph",
+     "email": true,
+     "github": "",
+     "lead": false
+    }
+   ],
+   "leads": [],
+   "topics": 2,
+   "planned": 2,
+   "submissions": 3,
+   "contributors": 2,
+   "awaiting": 3,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "PM",
+   "name": "Project Management",
+   "members": 1,
+   "people": [
+    "Anupa Sebastian"
+   ],
+   "team": [
+    {
+     "name": "Anupa Sebastian",
+     "email": true,
+     "github": "",
+     "lead": true
+    }
+   ],
+   "leads": [
+    "Anupa Sebastian"
+   ],
+   "topics": 1,
+   "planned": 2,
+   "submissions": 1,
+   "contributors": 1,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "HR",
+   "name": "HR",
+   "members": 2,
+   "people": [
+    "Sanpriya",
+    "Sreya Madhu"
+   ],
+   "team": [
+    {
+     "name": "Sanpriya",
+     "email": false,
+     "github": "",
+     "lead": true
+    },
+    {
+     "name": "Sreya Madhu",
+     "email": false,
+     "github": "",
+     "lead": false
+    }
+   ],
+   "leads": [
+    "Sanpriya"
+   ],
+   "topics": 1,
+   "planned": 2,
+   "submissions": 1,
+   "contributors": 1,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "OPS",
+   "name": "Operations",
+   "members": 1,
+   "people": [
+    "Sanpriya"
+   ],
+   "team": [
+    {
+     "name": "Sanpriya",
+     "email": false,
+     "github": "",
+     "lead": true
+    }
+   ],
+   "leads": [
+    "Sanpriya"
+   ],
+   "topics": 1,
+   "planned": 2,
+   "submissions": 1,
+   "contributors": 1,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "BD",
+   "name": "Business Development",
+   "members": 0,
+   "people": [],
+   "team": [],
+   "leads": [],
+   "topics": 0,
+   "planned": 0,
+   "submissions": 0,
+   "contributors": 0,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "QA",
+   "name": "Software Testing / QA",
+   "members": 0,
+   "people": [],
+   "team": [],
+   "leads": [],
+   "topics": 0,
+   "planned": 2,
+   "submissions": 0,
+   "contributors": 0,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  },
+  {
+   "code": "SHP",
+   "name": "Shopify Development",
+   "members": 0,
+   "people": [],
+   "team": [],
+   "leads": [],
+   "topics": 0,
+   "planned": 2,
+   "submissions": 0,
+   "contributors": 0,
+   "awaiting": 0,
+   "approved": 0,
+   "development": 0,
+   "completed": 0
+  }
+ ],
+ "topics": [
+  {
+   "number": 45,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/45",
+   "id": "RES-SHP-002",
+   "title": "Advanced CSS Techniques & Responsive Design",
+   "dept": "SHP",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research advanced styling, responsive layouts and modern design techniques to improve storefront experiences.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 0,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 44,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/44",
+   "id": "RES-SHP-001",
+   "title": "Shopify App Development",
+   "dept": "SHP",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research Shopify APIs, app extensions and custom app development to build additional functionality for Shopify stores.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 0,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 43,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/43",
+   "id": "RES-QA-002",
+   "title": "Performance & Load Testing",
+   "dept": "QA",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research tools to test application speed, server response, scalability and performance under high user traffic.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 0,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 42,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/42",
+   "id": "RES-QA-001",
+   "title": "API & Integration Testing",
+   "dept": "QA",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research methods to test API endpoints, data exchanges, third-party integrations and application functionality.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 0,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 41,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/41",
+   "id": "RES-OPS-003",
+   "title": "Operational Intelligence & Efficiency Measurement",
+   "dept": "OPS",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Develop a framework to measure departmental efficiency, turnaround times, operational costs and process improvements.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 1,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 40,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/40",
+   "id": "RES-OPS-002",
+   "title": "Internal Workflow & Approval Automation",
+   "dept": "OPS",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research and implement automated internal requests, approvals, documentation and recurring operational activities.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 1,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 39,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/39",
+   "id": "RES-HR-003",
+   "title": "HR Analytics & Workforce Planning",
+   "dept": "HR",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research workforce forecasting, employee retention, team capacity and future recruitment requirements.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 2,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 38,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/38",
+   "id": "RES-HR-002",
+   "title": "Employee Skill Mapping & Development Framework",
+   "dept": "HR",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Develop a structured process to identify skill gaps, training requirements and employee development opportunities.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 2,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 37,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/37",
+   "id": "RES-PM-003",
+   "title": "AI-Powered Resource Allocation & Workload Optimisation",
+   "dept": "PM",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research how AI can analyse task assignments, employee availability, workload and project priorities to recommend better resource allocation, balance workloads and improve project delivery efficiency.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 1,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 36,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/36",
+   "id": "RES-PM-002",
+   "title": "Automated Project Documentation & Knowledge Management",
+   "dept": "PM",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research ways to automate project documentation, meeting records, task handover notes, decision tracking and knowledge retrieval using AI.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 1,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 35,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/35",
+   "id": "RES-CLD-004",
+   "title": "Automated Backup & Disaster Recovery Framework",
+   "dept": "CLD",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Establish standardised backup schedules, recovery procedures, security monitoring and disaster recovery processes.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 2,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 34,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/34",
+   "id": "RES-CLD-003",
+   "title": "Cloud Infrastructure Monitoring Dashboard",
+   "dept": "CLD",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Develop a centralised internal dashboard to monitor servers, hosting accounts, resource usage and uptime.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 2,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 33,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/33",
+   "id": "RES-BIZ-002",
+   "title": "Software Testing, Deployment & Release Automation",
+   "dept": "BIZ",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research automated testing, bug tracking, CI/CD pipelines, release management and deployment processes.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 8,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 32,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/32",
+   "id": "RES-BIZ-001",
+   "title": "API Integration & Development Automation",
+   "dept": "BIZ",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research reusable API integration methods, automated testing and tools to reduce repetitive software development work.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 8,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 31,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/31",
+   "id": "RES-UX-003",
+   "title": "Design Quality & Accessibility Framework",
+   "dept": "UX",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Establish standardised design reviews, accessibility checks and usability testing before development handover.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 2,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 30,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/30",
+   "id": "RES-UX-002",
+   "title": "UI/UX Design & Review Automation",
+   "dept": "UX",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research tools and processes to improve prototyping, design reviews, feedback collection and design handovers.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 2,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 29,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/29",
+   "id": "RES-CRE-003",
+   "title": "Digital Asset Management & Content Organisation",
+   "dept": "CRE",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Develop a centralised system for storing, tagging, organising, retrieving and managing creative assets.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 2,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 28,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/28",
+   "id": "RES-CRE-002",
+   "title": "AI-Powered Creative Production Workflow",
+   "dept": "CRE",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research AI tools to improve the internal production of images, videos, advertisements and other creative assets.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 2,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 27,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/27",
+   "id": "RES-WEB-009",
+   "title": "Automated Website Monitoring & Maintenance",
+   "dept": "WEB",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research automated monitoring for uptime, errors, vulnerabilities, backups, updates and website health.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 7,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 26,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/26",
+   "id": "RES-WEB-008",
+   "title": "Website Performance & Quality Assurance Framework",
+   "dept": "WEB",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Develop standardised testing for website speed, mobile responsiveness, functionality, accessibility and technical quality before delivery.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 7,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 25,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/25",
+   "id": "RES-ADS-003",
+   "title": "Campaign Quality & Optimisation Framework",
+   "dept": "ADS",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Establish standardised campaign setup, tracking verification, quality checks, approval processes and optimisation reviews.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 0,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 24,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/24",
+   "id": "RES-ADS-002",
+   "title": "Paid Ads Reporting & Campaign Management Automation",
+   "dept": "ADS",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research ways to automate campaign reporting, performance tracking, routine checks and internal campaign management activities.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 0,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 23,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/23",
+   "id": "RES-SOC-004",
+   "title": "Social Media Quality & Performance Framework",
+   "dept": "SOC",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Develop standardised content review, publishing quality checks, performance evaluation and reporting processes.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 1,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 22,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/22",
+   "id": "RES-SOC-003",
+   "title": "Social Media Content Production & Reporting Automation",
+   "dept": "SOC",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research ways to streamline content planning, approvals, scheduling, performance reporting and repetitive activities.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 1,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 21,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/21",
+   "id": "RES-SEO-004",
+   "title": "SEO Quality & Productivity Framework",
+   "dept": "SEO",
+   "status": "planned",
+   "state": "open",
+   "month": "2027-01",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Establish standardised quality checks, review processes and performance evaluation methods to improve SEO delivery efficiency.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 6,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 20,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/20",
+   "id": "RES-SEO-003",
+   "title": "SEO Research & Reporting Automation",
+   "dept": "SEO",
+   "status": "planned",
+   "state": "open",
+   "month": "2026-12",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Research ways to automate keyword research, website audits, competitor analysis, reporting and routine SEO activities.",
+   "start": "",
+   "due": "",
+   "assigned": false,
+   "members": 6,
+   "submissions": 0,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-12-08"
+  },
+  {
+   "number": 19,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/19",
+   "id": "RES-WEB-007",
+   "title": "React.js & Component-Based Architecture",
+   "dept": "WEB",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "React.js & Component-Based Architecture",
+   "start": "2026-11-11",
+   "due": "2026-11-25",
+   "assigned": true,
+   "members": 7,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-28"
+  },
+  {
+   "number": 18,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/18",
+   "id": "RES-WEB-006",
+   "title": "Automated Testing Framework",
+   "dept": "WEB",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Automated Testing Framework",
+   "start": "2026-11-11",
+   "due": "2026-11-25",
+   "assigned": true,
+   "members": 7,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-28"
+  },
+  {
+   "number": 17,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/17",
+   "id": "RES-WEB-005",
+   "title": "Automated task & milestone tracking (QA)",
+   "dept": "WEB",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Automated task & milestone tracking (QA)",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 7,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 16,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/16",
+   "id": "RES-WEB-004",
+   "title": "Shopify App Development",
+   "dept": "WEB",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Shopify App Development",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 7,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 15,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/15",
+   "id": "RES-WEB-003",
+   "title": "Custom Plugin Development",
+   "dept": "WEB",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Custom Plugin Development",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 7,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 14,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/14",
+   "id": "RES-WEB-002",
+   "title": "Theme Development – ThemeForest & WordPress Theme Research",
+   "dept": "WEB",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Theme Development – ThemeForest & WordPress Theme Research",
+   "start": "2026-10-01",
+   "due": "2026-11-02",
+   "assigned": true,
+   "members": 7,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-05"
+  },
+  {
+   "number": 13,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/13",
+   "id": "RES-WEB-001",
+   "title": "Generative AI in Software Development",
+   "dept": "WEB",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Generative AI in Software Development",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 7,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 12,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/12",
+   "id": "RES-UX-001",
+   "title": "AI-driven UX optimisation",
+   "dept": "UX",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "AI-driven UX optimisation",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 2,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 11,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/11",
+   "id": "RES-SOC-002",
+   "title": "Social Listening & Audience Sentiment",
+   "dept": "SOC",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Social Listening & Audience Sentiment",
+   "start": "2026-11-11",
+   "due": "2026-11-25",
+   "assigned": true,
+   "members": 1,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 1,
+   "leadSummary": null,
+   "leadDue": "2026-11-28"
+  },
+  {
+   "number": 10,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/10",
+   "id": "RES-SOC-001",
+   "title": "AI-powered social media automation & scheduling",
+   "dept": "SOC",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "AI-powered social media automation & scheduling",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 1,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 1,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 9,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/9",
+   "id": "RES-SEO-002",
+   "title": "Integrated Marketing Strategy & Cross-Department Workflow Development",
+   "dept": "SEO",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Integrated Marketing Strategy & Cross-Department Workflow Development",
+   "start": "2026-11-11",
+   "due": "2026-11-25",
+   "assigned": true,
+   "members": 6,
+   "submissions": 4,
+   "approved": 0,
+   "withLead": 4,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-28"
+  },
+  {
+   "number": 8,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/8",
+   "id": "RES-SEO-001",
+   "title": "SEO automation & predictive ranking",
+   "dept": "SEO",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "SEO automation & predictive ranking",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 6,
+   "submissions": 4,
+   "approved": 0,
+   "withLead": 3,
+   "forwarded": 1,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 7,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/7",
+   "id": "RES-PM-001",
+   "title": "Automated task & milestone tracking",
+   "dept": "PM",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Automated task & milestone tracking",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 1,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 1,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 6,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/6",
+   "id": "RES-OPS-001",
+   "title": "Leadership Training – \"Discipline Framework\"",
+   "dept": "OPS",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Leadership Training – \"Discipline Framework\"",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 1,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 5,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/5",
+   "id": "RES-HR-001",
+   "title": "AI-powered recruitment funnels",
+   "dept": "HR",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "AI-powered recruitment funnels",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 2,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 4,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/4",
+   "id": "RES-CRE-001",
+   "title": "Asset Library with smart tagging",
+   "dept": "CRE",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Asset Library with smart tagging",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 2,
+   "submissions": 2,
+   "approved": 0,
+   "withLead": 1,
+   "forwarded": 1,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 3,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/3",
+   "id": "RES-CLD-002",
+   "title": "Managed WordPress Hosting & Infrastructure Benchmarking",
+   "dept": "CLD",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Managed WordPress Hosting & Infrastructure Benchmarking",
+   "start": "2026-11-11",
+   "due": "2026-11-25",
+   "assigned": true,
+   "members": 2,
+   "submissions": 2,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-28"
+  },
+  {
+   "number": 2,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/2",
+   "id": "RES-CLD-001",
+   "title": "When to use Compute Engine, GKE, Cloud Run, BigQuery, Cloud SQL & Bigtable",
+   "dept": "CLD",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "When to use Compute Engine, GKE, Cloud Run, BigQuery, Cloud SQL & Bigtable",
+   "start": "2026-10-01",
+   "due": "2026-10-30",
+   "assigned": true,
+   "members": 2,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-02"
+  },
+  {
+   "number": 1,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/1",
+   "id": "RES-ADS-001",
+   "title": "Integrated Marketing Strategy & Cross-Department Workflow Development",
+   "dept": "ADS",
+   "status": "under-review",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "objective": "Integrated Marketing Strategy & Cross-Department Workflow Development",
+   "start": "2026-11-11",
+   "due": "2026-11-25",
+   "assigned": true,
+   "members": 0,
+   "submissions": 1,
+   "approved": 0,
+   "withLead": 0,
+   "forwarded": 0,
+   "leadSummary": null,
+   "leadDue": "2026-11-28"
+  }
+ ],
+ "submissions": [
+  {
+   "number": 72,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/72",
+   "id": "RES-SEO-002-S04",
+   "title": "Integrated Marketing Strategy & Cross-Department Workflow Development — Cinderella Peter",
+   "dept": "SEO",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "incomplete",
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SEO-002",
+   "researcher": "Cinderella Peter",
+   "stage": "final",
+   "recommendation": "",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "",
+    "opportunities": "",
+    "risks": "",
+    "attachments": "https://docs.google.com/document/d/1XAZ6Yr0ELteaJHmWkcVaPQDi1B1dA0X9HcXG4sqL6jQ/edit?tab=t.0",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 71,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/71",
+   "id": "RES-CLD-002-S02",
+   "title": "Managed WordPress Hosting & Infrastructure Benchmarking — Claire Bobby",
+   "dept": "CLD",
+   "status": "submitted",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-CLD-002",
+   "researcher": "Claire Bobby",
+   "stage": "final",
+   "recommendation": "Compare leading managed WordPress hosting providers and identify the most suitable solutions based on technical capabilities, cost, reliability and the company's business requirements.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Evaluate hosting providers based on infrastructure capabilities, website performance, security features, pricing models and scalability options.",
+    "opportunities": "Identify cost-effective and reliable hosting solutions to improve internal hosting infrastructure, website management and overall service delivery",
+    "risks": "High hosting costs, security vulnerabilities, performance issues, provider dependency and scalability limitations.",
+    "attachments": "https://docs.google.com/document/d/1U4pEMGSVRU84Jo0MeUFuYsgCy5PlhEi-l20w9cFa8ng/edit?usp=sharing",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 70,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/70",
+   "id": "RES-SEO-002-S03",
+   "title": "Integrated Marketing Strategy & Cross-Department Workflow Development — Adithya Unni",
+   "dept": "SEO",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SEO-002",
+   "researcher": "Adithya Unni",
+   "stage": "final",
+   "recommendation": "Focus on developing a unified, data-driven marketing strategy where SEO, social media and paid advertising teams work towards shared business objectives through coordinated workflows, content planning and collaboration.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Shared KPIs align SEO, social and paid around business results.\nEach channel’s insights improve the others’ targeting, content and creative.\nWeekly joint meetings turn shared data into coordinated actions.",
+    "opportunities": "Better budget allocation, content reuse, faster testing, better customer insight, AI and automation, improved measurement",
+    "risks": "Data silos, poor cross-team collaboration, inconsistent brand messaging, inaccurate attribution and measurement",
+    "attachments": "https://docs.google.com/document/d/10e1mpRx0l3zmy2CHHCnn9xJGtnTFAw5Xh58gKlinVVg/edit?usp=sharing",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 69,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/69",
+   "id": "RES-ADS-001-S01",
+   "title": "Integrated Marketing Strategy & Cross-Department Workflow Development — Abhijai J",
+   "dept": "ADS",
+   "status": "revision-required",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-ADS-001",
+   "researcher": "Abhijai J",
+   "stage": "final",
+   "recommendation": "Build the central dashboard using existing tools such as GA4, Search Console and Looker Studio. Introduce the joint campaign brief and the shared creative library.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Comments, questions and trending topics show demand before it appears in search data.",
+    "opportunities": "Sharing keyword and ranking data lets Paid Ads cut bids where organic already ranks well, and put that budget where it adds real value.",
+    "risks": "Too many syncs and long reports will lead to disengagement and dropped routines.",
+    "attachments": "https://docs.google.com/document/d/1XepqBUzU7lauVo5l1kVRTGPzP_C96eiOEpreAtXbvaY/edit?usp=sharing\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [
+    {
+     "by": "sheet",
+     "decision": "revise",
+     "scores": null,
+     "at": "2026-12-05T18:27:51.665Z",
+     "notes": ""
+    }
+   ],
+   "reviews": 1,
+   "score": null,
+   "waitingDays": null
+  },
+  {
+   "number": 68,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/68",
+   "id": "RES-CLD-002-S01",
+   "title": "Managed WordPress Hosting & Infrastructure Benchmarking — Angel Joseph",
+   "dept": "CLD",
+   "status": "submitted",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-CLD-002",
+   "researcher": "Angel Joseph",
+   "stage": "final",
+   "recommendation": "Choose a hosting provider that offers a good balance of security, performance, scalability and affordability.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Managed WordPress hosting simplifies website management and improves performance, security and reliability.",
+    "opportunities": "Better performance optimization, automated backups and stronger security.",
+    "risks": "Plugin vulnerabilities, website downtime, data loss and increasing hosting costs.",
+    "attachments": "https://docs.google.com/document/d/13gl8rdJAUdnwWFWU4R8gP1ww8_MiILPN/edit?usp=sharing&ouid=103084992311001608769&rtpof=true&sd=true",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 67,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/67",
+   "id": "RES-SEO-002-S02",
+   "title": "Integrated Marketing Strategy & Cross-Department Workflow Development — Bobin John",
+   "dept": "SEO",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SEO-002",
+   "researcher": "Bobin John",
+   "stage": "final",
+   "recommendation": "Establish an integrated marketing workflow with shared reporting, coordinated planning, clear responsibilities and regular performance evaluation.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Marketing departments often work in silos, underutilising shared data, content, insights and performance learnings.",
+    "opportunities": "Integrate SEO, Social Media and Paid Ads through shared insights, coordinated campaigns, content repurposing and common KPIs.",
+    "risks": "Poor communication, duplicated efforts, conflicting goals and unclear ownership can reduce efficiency and marketing performance.",
+    "attachments": "https://docs.google.com/document/d/14v9rY16_Oh-3LWp7_dA1oGB5zmHaSJDI8gRi38Jjp20/edit?tab=t.0\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 66,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/66",
+   "id": "RES-SOC-002-S01",
+   "title": "Social Listening & Audience Sentiment — Vedamalika PB",
+   "dept": "SOC",
+   "status": "forwarded",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SOC-002",
+   "researcher": "Vedamalika PB",
+   "stage": "final",
+   "recommendation": "Months 1–2: Start on Planet Media's own brand.\nMonths 3–4: Pilot with 2–3 clients.\nMonth 5 onwards: Launch to all clients.\nNow: Name an owner and book demos with Brand24 and Sprout Social.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "1. Brands want agencies to handle listening, which is a service gap for us.\n2. It pairs well with our SEO and social media work.\n3. Clients need action, not just reports.\n4. AI speeds it up but needs human checks.\n5. Testing on our own brand first proves it works.",
+    "opportunities": "1. More leads and fewer lost clients for Planet Media\n2. A new three-level client service built into PACT\n3. AI alert workflows from the Solutions team\n4. Stronger, data-backed client reporting",
+    "risks": "1. AI misreads sarcasm and slang\n2. Tools miss some posts because of platform data limits\n3. Privacy: track public topics, not individuals, and get client sign-off\n4. Needs a clear owner or it gets dropped",
+    "attachments": "https://docs.google.com/presentation/d/1UXfhuFPGueYRQfIIH_8D-pPmslHlh_AW/edit?usp=sharing\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [
+    {
+     "by": "sheet",
+     "decision": "note",
+     "scores": null,
+     "at": "2026-12-05T18:27:43.202Z",
+     "notes": "Validate mention coverage, mood label accuracy, alert speed, account integrations and manual checking needed during the pilot."
+    }
+   ],
+   "reviews": 1,
+   "score": null,
+   "waitingDays": null
+  },
+  {
+   "number": 65,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/65",
+   "id": "RES-SOC-001-S01",
+   "title": "AI-powered social media automation & scheduling — Vedamalika PB",
+   "dept": "SOC",
+   "status": "forwarded",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SOC-001",
+   "researcher": "Vedamalika PB",
+   "stage": "final",
+   "recommendation": "Pilot GravityWrite for caption and hashtag generation, alongside its social scheduling module, across 2–3 accounts. Benchmark workflow time, content quality and publishing reliability. Evaluate Buffer as an alternative scheduling layer if advanced calendar functionality is required.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "1. AI-driven content generation supports bulk caption creation, brand voice consistency and automated hashtag suggestions.\n\n2. Multi-platform scheduling centralises publishing through a unified content calendar.\n\n3. Platform-specific content adaptation supports different channel formats and audience requirements.\n\n4. GravityWrite leads in AI content generation, while Buffer offers stronger scheduling and calendar management.",
+    "opportunities": "1. Automate repetitive content creation and publishing workflows.\n\n2. Centralise multi-account and multi-platform management.\n\n3. Scale content production through batch generation and reusable templates.\n\n4. Reduce manual scheduling and cross-platform publishing overhead.",
+    "risks": "1. AI output may require brand and factual validation.\n\n2. API and platform integration limitations may affect publishing functionality.\n\n3. Subscription tiers may restrict account connections and publishing volume.\n\n4. Platform-specific formatting or publishing errors.",
+    "attachments": "https://docs.google.com/document/d/1jNw8wPvDiHl4BLdB8uSCs459kxV3BQsS/edit?usp=sharing\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [
+    {
+     "by": "sheet",
+     "decision": "note",
+     "scores": null,
+     "at": "2026-12-05T18:27:39.979Z",
+     "notes": "Validate time savings, API integrations, account limits, publishing reliability and manual editing requirements during the pilot study."
+    }
+   ],
+   "reviews": 1,
+   "score": null,
+   "waitingDays": null
+  },
+  {
+   "number": 64,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/64",
+   "id": "RES-OPS-001-S01",
+   "title": "Leadership Training – \"Discipline Framework\" — Treesa Sebastian",
+   "dept": "OPS",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-OPS-001",
+   "researcher": "Treesa Sebastian",
+   "stage": "final",
+   "recommendation": "Pilot it with department leads for one quarter against a baseline, with each leader committing to two or three visible behaviours. Run refreshers at 30 and 90 days, then decide on a wider rollout based on the results.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Discipline comes from routines and clear standards rather than willpower, and teams copy what leaders do more than what they say. Small, consistent habits beat occasional big efforts, and clear expectations with accountability reduce overdues and rework",
+    "opportunities": "The framework can be tied to metrics already tracked, such as late logins, overdue tickets and rework, so its impact is measurable. It also gives leaders a common standard across departments and can become a reusable training module for new lead",
+    "risks": "If framed poorly, it can feel like policing and hurt morale. It may also fade without follow-up after a one-time session, and it loses credibility if leaders don’t model the behaviours themselves.",
+    "attachments": "https://docs.google.com/document/d/1nAmIxgLlWNg4n_7zLhdCM2wCnB8Qwmab/edit\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 63,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/63",
+   "id": "RES-CRE-001-S02",
+   "title": "Asset Library with smart tagging — Sumesh Kumar",
+   "dept": "CRE",
+   "status": "forwarded",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-CRE-001",
+   "researcher": "Sumesh Kumar",
+   "stage": "final",
+   "recommendation": "Shortlist the mid-size tools (Canto, Pix.io, Stockpress)",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "• DAM vs. CMS\n• Ai asset libraries benefits\n• Implementation & management",
+    "opportunities": "• Creates a strong filemanagement system",
+    "risks": "• Over-standardisation may limit custom design.",
+    "attachments": "https://drive.google.com/file/d/1UNf3cKZDjRV8f62WGcQTok-iD0zNOQkK/view?usp=sharing\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": null
+  },
+  {
+   "number": 62,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/62",
+   "id": "RES-CRE-001-S01",
+   "title": "Asset Library with smart tagging — Srudhin Chandran",
+   "dept": "CRE",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-CRE-001",
+   "researcher": "Srudhin Chandran",
+   "stage": "final",
+   "recommendation": "Pilot on one asset library, score AI tags against human tags, and set taxonomy, approval and rights rules before scaling. Choose a tool with hybrid search and test it using the vendor questions in the deck.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "1) AI DAMs auto-tag, recognise objects and faces, transcribe, smart-crop and support search by description. 2) Visual search embeds images and text in one vector space (CLIP, SigLIP2) and ranks results by similarity. 3) Forrester Wave 2026 Leaders: Adobe, Aprimo, Bynder, OpenText, Orange Logic. 4) Vendor reports say about 4 in 5 organisations already use AI in DAM (vendor-reported, so directional). 5) The practical setup is hybrid: metadata filters for rights and status, plus semantic search for discovery.",
+    "opportunities": "Faster asset retrieval and far less manual tagging, with easier reuse of existing creative assets and visual-similarity search across large libraries.",
+    "risks": "AI-tagged does not mean well-tagged. Governance, rights and brand approvals can lag behind automation, and provenance (C2PA) and facial-recognition privacy need vendor answers. Most market figures are vendor-reported.",
+    "attachments": "https://drive.google.com/file/d/12CIxJpKOi36AOK6PpLgGFUUNN3o2hPBl/view?usp=drive_link\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 61,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/61",
+   "id": "RES-HR-001-S01",
+   "title": "AI-powered recruitment funnels — Sreya Madhu",
+   "dept": "HR",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-HR-001",
+   "researcher": "Sreya Madhu",
+   "stage": "final",
+   "recommendation": "Keep human oversight in hiring decisions, Combine AI insights with human evaluation",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "AI reduces recruitment time and manual effort, Improve candidate experience through automation. Use AI to make recruitment more structured and data-driven,",
+    "opportunities": "Faster CV screening and candidate shortlisting, Automated candidate communication and interview scheduling, Reduced HR administrative workload",
+    "risks": "Data privacy and security concerns, Overdependence on AI-generated assessments, Incorrect or misleading AI-generated information",
+    "attachments": "https://docs.google.com/presentation/d/10iaVMj3JzGIH4a0_2xs1tAa5V-gTiGHTfrFXsiXV-Fk/edit?usp=sharing",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 60,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/60",
+   "id": "RES-WEB-007-S01",
+   "title": "React.js & Component-Based Architecture — Siji Raju",
+   "dept": "WEB",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-WEB-007",
+   "researcher": "Siji Raju",
+   "stage": "final",
+   "recommendation": "Follow a standardized component architecture.\n\nBuild small, independent components with clear responsibilities.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "React promotes reusable and modular components.\nProps and state enable dynamic UI development.\nComponent-based architecture improves maintainability.",
+    "opportunities": "Build a shared reusable component library across projects.\nDevelop interactive interfaces with less code duplication.\nMaintain consistent UI across multiple projects.",
+    "risks": "Poor component structure can increase complexity.\nIncorrect state management can cause bugs.\nRequires additional learning and integration effort.\nInconsistent coding standards can reduce reusability.",
+    "attachments": "https://docs.google.com/document/d/1YAdqFUTQylX3qN7nKiQn-lEGfwlSEM8OIO6XTYxQa3I/edit?tab=t.0\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 59,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/59",
+   "id": "RES-WEB-004-S01",
+   "title": "Shopify App Development — Siji Raju",
+   "dept": "WEB",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-WEB-004",
+   "researcher": "Siji Raju",
+   "stage": "final",
+   "recommendation": "Start with a basic Shopify app that fetches and displays products using the GraphQL Admin API. Test it in a development store with read-only permissions. Further enhance the app with pagination, product search, inventory monitoring, and webhook-based automation.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "• Shopify custom apps can extend store functionality and automate repetitive store-management tasks.\n• GraphQL Admin API allows developers to fetch only the required product fields, such as product ID, title, vendor, status, and price.\n• Shopify CLI and the React Router app template simplify app setup and provide built-in authentication structure.\n• Apps should use minimum required access scopes, such as read_products for read-only product retrieval.\n• Webhooks enable event-driven automation by notifying apps when specific Shopify store events occur.",
+    "opportunities": "• Build custom apps to automate repetitive Shopify store-management tasks.\n• Fetch and display product information through the GraphQL Admin API.\n• Develop reusable app solutions for inventory monitoring, product reporting, and store integrations.\n• Use webhooks to automate workflows based on product updates and other store events.",
+    "risks": "• API access requires proper authentication and permission scopes.\n• API rate limits, pagination, and version updates may affect implementation.\n• Exposing access tokens or credentials can create security risks.\n• Webhook failures or duplicate event deliveries may cause incorrect processing.\n• App development and maintenance require ongoing testing and updates.",
+    "attachments": "https://docs.google.com/document/d/1LfgrFCe1Bqr0cbhXEP0Dm0HnghjsyoN8Q23PT7BYmrg/edit?tab=t.0\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 58,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/58",
+   "id": "RES-SEO-001-S04",
+   "title": "SEO automation & predictive ranking — Safrin Basheer",
+   "dept": "SEO",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SEO-001",
+   "researcher": "Safrin Basheer",
+   "stage": "final",
+   "recommendation": "Start with 8–10 high-frequency components and document usage rules.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "1 ) Automation saves time but human judgement is still needed.\n2) Predictive ranking only gives an estimate of what may happen. It can be wrong.\n3) Both work better together. Automation collects the data and prediction helps us plan what to do first.\n4) If the data is wrong or incomplete, the reports and forecasts will also be wrong.\n5) It is better to start small with reports and alerts, then add forecasting later.",
+    "opportunities": "1 ) We can save time on monthly reports and audits\n 2) find drops in traffic or rankings earlier\n 3) and decide which pages to work on first.\n4) It also helps us handle more pages and more clients without a lot more work.",
+    "risks": "Wrong data can lead to wrong decisions. Forecasts can miss because of Google updates or competitor changes. If we automate too much without checking, mistakes can go live on the website. Creating a lot of low-quality content just for rankings can also go against Google’s policies.",
+    "attachments": "https://docs.google.com/document/d/19L3MSMubr77qwLGPFph6yZJmzaMawNwIZblt_eQ2ytw/edit?usp=sharing",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 57,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/57",
+   "id": "RES-WEB-003-S01",
+   "title": "Custom Plugin Development — Ragapriya G",
+   "dept": "WEB",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "incomplete",
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-WEB-003",
+   "researcher": "Ragapriya G",
+   "stage": "final",
+   "recommendation": "",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "",
+    "opportunities": "",
+    "risks": "",
+    "attachments": "https://drive.google.com/file/d/10ewRCFg8b0W5a_qJ0ZNxEvYtoAFoHwDg/view?usp=drive_link",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 56,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/56",
+   "id": "RES-WEB-002-S01",
+   "title": "Theme Development – ThemeForest & WordPress Theme Research — Prabhakaran J",
+   "dept": "WEB",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-WEB-002",
+   "researcher": "Prabhakaran J",
+   "stage": "final",
+   "recommendation": "Select one industry based on existing client projects. Develop a Block-based WordPress Theme with a Companion Plugin. Complete a 14-week development plan, test it on at least two client projects and evaluate direct sales after a six-month pilot.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "1. ThemeForest provides insights into popular WordPress theme categories and market trends. 2. Block Themes and WordPress Site Editor offer modern editing capabilities. 3. Industry-specific themes can provide better niche-focused solutions. 4. Reusable themes can reduce website development time. 5. Performance, accessibility, security and responsive design are essential for commercial themes.",
+    "opportunities": "Develop an original company-owned WordPress theme; reuse it across multiple client projects; reduce development time; improve website quality and consistency; explore direct theme sales as a future revenue stream.",
+    "risks": "ThemeForest author applications are currently paused for new Theme authors; high competition; direct sales require marketing and customer support; plugin licensing issues; ongoing maintenance and compatibility requirements.",
+    "attachments": "https://docs.google.com/document/d/192uEfGeuh9YY5JX-mXd0ggtu8CMDo_gz/edit?usp=drive_link&ouid=112810371136490641567&rtpof=true&sd=true",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 55,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/55",
+   "id": "RES-SEO-002-S01",
+   "title": "Integrated Marketing Strategy & Cross-Department Workflow Development — Kukku Paul",
+   "dept": "SEO",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SEO-002",
+   "researcher": "Kukku Paul",
+   "stage": "final",
+   "recommendation": "Run SEO, Social and Paid as one team with shared goals",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "1. The three channels affect each other, so working separately wastes money. For example, ads often pay for clicks SEO would win for free.\n2. Each team has data the others need: SEO knows searches, Social knows engagement, and Paid knows what converts.",
+    "opportunities": "Lower ad costs by not paying for clicks organic search already wins.\nFaster SEO growth using proven ad keywords and social topics.\nMore content with less effort by reusing top performers.",
+    "risks": "Reused content can feel repetitive.",
+    "attachments": "https://docs.google.com/document/d/1ogyijQBiWM_36ibxXhcN4I6Vjf1cLRBD8lNr9d_nafc/edit?usp=sharing",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 54,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/54",
+   "id": "RES-SEO-001-S03",
+   "title": "SEO automation & predictive ranking — Kukku Paul",
+   "dept": "SEO",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SEO-001",
+   "researcher": "Kukku Paul",
+   "stage": "final",
+   "recommendation": "Use Arvow’s SEO Editor to update existing pages that are losing rankings, before using it to write new articles.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Audits, keyword research, internal linking and reporting can be automated; Arvow can auto-write and publish blogs but needs human editing; AI Overviews reduce clicks, so we must pick keywords people still click.",
+    "opportunities": "Use Arvow Autoblog with editor review to publish faster, plus a simple keyword scorecard to choose keywords we can rank for.",
+    "risks": "Publishing unchecked AI content at scale can trigger Google spam penalties.",
+    "attachments": "https://docs.google.com/document/d/1Mhy3wnVPC0DWbh-mhAOZWjtG_MaFK0PoZ2pNIhgF75g/edit?usp=sharing",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 53,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/53",
+   "id": "RES-CLD-001-S01",
+   "title": "When to use Compute Engine, GKE, Cloud Run, BigQuery, Cloud SQL & Bigtable — Claire Bobby",
+   "dept": "CLD",
+   "status": "submitted",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-CLD-001",
+   "researcher": "Claire Bobby",
+   "stage": "final",
+   "recommendation": "Evaluate each service based on workload,scalability,\nmanagement effort,security and cost to choose the\nmost suitable GCP solution",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "ComputeEngine offers VMControl,GKE orchestrates containers and Cloud Run\nsimplifies deployment.BigQuery handles analytics,Cloud SQL relational data\nand Bigtable NoSQL workloads.",
+    "opportunities": "Select services according to workload require\nments to improve scalability and operational\nefficiency.",
+    "risks": "Incorrect service selection can increase costs\nand operational complexity.",
+    "attachments": "https://docs.google.com/document/d/1l4Pmk_VTa67i8vRpBC1JIFsJ7VrNZWetjJCdp6ANSC0/edit?usp=sharing",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 52,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/52",
+   "id": "RES-SEO-001-S02",
+   "title": "SEO automation & predictive ranking — Aswin Raj",
+   "dept": "SEO",
+   "status": "forwarded",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SEO-001",
+   "researcher": "Aswin Raj",
+   "stage": "final",
+   "recommendation": "Automate the data layer first on 1–2 pilot accounts",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Reporting, audits and data pulls can be automated well, but strategy and content judgement still need people.",
+    "opportunities": "Automate Search Console and GA4 reporting and ranking-drop alerts.",
+    "risks": "Automated reports without interpretation can mislead clients.",
+    "attachments": "https://docs.google.com/document/d/1gaaubsPH-818j2S0JLzNuSJZQYG4k6ux_OwX9pjOXU4/edit?tab=t.0",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": null
+  },
+  {
+   "number": 51,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/51",
+   "id": "RES-UX-001-S01",
+   "title": "AI-driven UX optimisation — Aparna Visakh",
+   "dept": "UX",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "needs-attachment",
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-UX-001",
+   "researcher": "Aparna Visakh",
+   "stage": "final",
+   "recommendation": "Start with a small AI-assisted UX pilot focusing on usability feedback analysis, research synthesis and design iteration. Measure time savings, output quality and user experience improvements before scaling across design workflows..",
+   "hasAttachment": false,
+   "answers": {
+    "insights": "1. AI accelerates user research synthesis, feedback analysis and usability evaluation. 2. AI supports UI generation, prototyping and design iteration. 3. Predictive analytics can identify behavioural patterns and potential usability issues. 4. AI enables personalised and adaptive user experiences. 5. Human validation remains essential to ensure usability, accessibility and accuracy.",
+    "opportunities": "Automate repetitive UX tasks, reduce research and design turnaround time, improve design consistency, enable data-driven decisions, accelerate experimentation and enhance product usability.",
+    "risks": "AI-generated inaccuracies, biased research data, customer data privacy concerns, over-reliance on automation, accessibility gaps, generic UI outputs and additional implementation and maintenance costs.",
+    "attachments": "⚠️ Not linked in the old sheet — original entry: \"file:///C:/Users/User/Downloads/AI-Driven-UX-Optimisation-From-Manual-Design-to-Intelligent-Experiences.pdf\". Please attach the file.",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 50,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/50",
+   "id": "RES-PM-001-S01",
+   "title": "Automated task & milestone tracking — Anupa Sebastian",
+   "dept": "PM",
+   "status": "forwarded",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-PM-001",
+   "researcher": "Anupa Sebastian",
+   "stage": "final",
+   "recommendation": "Keep Jira, but simplify it before automating anything:\n\nUse one shared workflow across WD, WPD and WPS, add a required Client field, and create dated milestones for every project.\nIntroduce five team rules, starting with “no ticket, no work” and requiring an estimate and due date before work starts.\nUpgrade to Jira Standard, about US$7.91 per user per month, and set up the automation rules and the PM digest.\nBuild a portfolio sheet for leadership, then pilot client sheets with [2 clients].\nTighten the client process with one support email, agreed approval turnaround times, and formal change requests.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Status depends on one person. Project status is collected at stand-up and kept in the PM’s notes, so Gino, Treesa and clients have to ask for updates.\nJira’s setup is the main reason it isn’t updated. The three boards use three different workflows with 19 statuses, and WPD mixes build stages with progress statuses. Some team members update correctly and others find it confusing.\nThere is nothing to measure progress against. Time is logged, but estimates are optional and milestones have no dates, so no work can be flagged as late or over budget.\nForgotten tasks share one cause. Follow-ups, internal tasks and requests from calls or chats often never become tickets with due dates.\nClient delays are invisible. Requests come through several channels, and time spent waiting on clients isn’t measured, so client-caused delays look like team delays.",
+    "opportunities": "Build on existing habits. The team already logs time in Jira, and all three boards already have a “Pending Client” status.\nRemove the PM as the bottleneck. Auto-updating Google Sheets can show status to Gino, Treesa and each client without anyone asking.\nLet automation do the chasing. Jira rules can send reminders about stale, overdue, over-estimate and waiting-on-client work, plus a daily digest for the PM.\nUse the data with clients. Waiting-on-client time and revision counts give factual support in discussions about delays and scope creep.\nLow cost. The company already has Jira and Google Workspace, and Gino and Treesa don’t need Jira seats to view the sheets.",
+    "risks": "Team adoption. The new rules only work if everyone follows them, so they are kept to five and compliance will be visible in the portfolio sheet.\nFree plan limits. The 10-user cap and 100 automation runs a month aren’t enough for daily reminders across 10+ projects.\nSheet sync reliability. Some users report that the free add-on’s scheduled refresh fails, so it needs checking during the pilot, with a paid add-on (about US$20 a month) as a fallback.\nClients disputing hours. Showing logged hours to clients could lead to billing debates, so Gino needs to confirm what clients can see.\nData privacy. Each client must see only their own data, which means one view-only sheet per client.\nNotification overload. Reminder thresholds may need adjusting after the first month.",
+    "attachments": "https://docs.google.com/document/d/1s-SoUvzVvwGn400Y9MQ83lWDGEC8MmWOtslz6kaNv_U/edit?tab=t.0",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": null
+  },
+  {
+   "number": 49,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/49",
+   "id": "RES-WEB-001-S01",
+   "title": "Generative AI in Software Development — Albert Joseph",
+   "dept": "WEB",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-WEB-001",
+   "researcher": "Albert Joseph",
+   "stage": "final",
+   "recommendation": "Run a small, four-week pilot with an approved tool. Compare similar tasks with and without AI, tracking total time, accepted work, defects, rework, and tool costs.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Generative AI can draft code, tests, explanations, and documentation; its output can be wrong or insecure and must be reviewed; it can support frontend, backend, UI/UX, testing, and SEO work; productivity results vary by task and should be measured; the effect on early-career jobs is uncertain.",
+    "opportunities": "Pilot AI on low-risk tasks such as code explanations, test ideas, and documentation; measure whether it reduces total effort while maintaining quality.",
+    "risks": "Incorrect or insecure output, exposure of private code, licensing concerns, review and rework costs, and uncertain productivity benefits.",
+    "attachments": "https://drive.google.com/file/d/1EZPutScQlMhYlNbnoKomcDUKJ1LW_49E/view?usp=drive_link",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 48,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/48",
+   "id": "RES-SEO-001-S01",
+   "title": "SEO automation & predictive ranking — Adithya Unni",
+   "dept": "SEO",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-SEO-001",
+   "researcher": "Adithya Unni",
+   "stage": "final",
+   "recommendation": "Build a closed-loop workflow using Google Search Console, Google Analytics, Semrush, Ahrefs, Screaming Frog and Looker Studio. Compare predicted results with actual rankings, traffic and conversions, with human oversight at key stages.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Automation improves SEO efficiency and consistency, Predictive ranking estimates future rankings and traffic potential, Integrated SEO tools support data-driven prioritisation.",
+    "opportunities": "Automate technical audits and reporting, Forecast traffic potential, Prioritise high-value keywords and Measure SEO performance using Looker Studio dashboards.",
+    "risks": "Algorithm updates can reduce prediction accuracy,Inaccurate data can produce misleading forecasts.",
+    "attachments": "https://docs.google.com/document/d/1gIPev-GiZhActIvdinPF1WJepl_C3hHgbwNA-Ycu6B4/edit?usp=sharing",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 47,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/47",
+   "id": "RES-WEB-006-S01",
+   "title": "Automated Testing Framework — Anjana KV",
+   "dept": "WEB",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-11",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-WEB-006",
+   "researcher": "Anjana KV",
+   "stage": "final",
+   "recommendation": "Adopt Playwright as the primary UI automation framework, supported by API automation and human-reviewed LLM-assisted test generation.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Automate stable, repetitive, high-value regression and smoke tests first; do not attempt to automate every manual test.",
+    "opportunities": "Integrating automated tests into CI/CD provides faster feedback, earlier defect detection, and greater release confidence.",
+    "risks": "Flaky or poorly designed automated tests reduce trust in the suite and create false alarms or missed defects.",
+    "attachments": "https://docs.google.com/document/d/1UFJ8CVOcC68dMBPh6zMGaV-xOEAzJOWyNYWXh9n-wBQ/edit?usp=sharing\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  },
+  {
+   "number": 46,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/46",
+   "id": "RES-WEB-005-S01",
+   "title": "Automated task & milestone tracking (QA) — Anjana KV",
+   "dept": "WEB",
+   "status": "with-lead",
+   "state": "open",
+   "month": "2026-10",
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "researchId": "RES-WEB-005",
+   "researcher": "Anjana KV",
+   "stage": "final",
+   "recommendation": "Pilot one release milestone, validate result mapping, and define clear release-readiness criteria.",
+   "hasAttachment": true,
+   "answers": {
+    "insights": "Manual QA status updates can delay visibility into task completion and milestone progress.",
+    "opportunities": "Automate test-result reporting and milestone tracking using TestRail, Jira, and GitHub Actions.",
+    "risks": "Incorrect test mapping or failed integrations can produce inaccurate progress reports.",
+    "attachments": "https://docs.google.com/document/d/1ouL3jsk-ofSvGtDU0i9rvCEWJdtvTcOnWBoYaZuCJM4/edit?usp=sharing\n(recovered from the personal R&D sheet)",
+    "sources": "",
+    "blockers": ""
+   },
+   "reviewList": [],
+   "reviews": 0,
+   "score": null,
+   "waitingDays": 0
+  }
+ ],
+ "leadSummaries": [],
+ "developments": [],
+ "ideas": [
+  {
+   "number": 79,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/79",
+   "id": "IDEA-007",
+   "title": "React.js & Component-Based Architecture",
+   "dept": "WEB",
+   "status": "new",
+   "state": "open",
+   "month": null,
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "name": "Siji",
+   "votes": 0
+  },
+  {
+   "number": 78,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/78",
+   "id": "IDEA-006",
+   "title": "Modern JavaScript (ES6+)",
+   "dept": "WEB",
+   "status": "new",
+   "state": "open",
+   "month": null,
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "name": "Siji",
+   "votes": 0
+  },
+  {
+   "number": 77,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/77",
+   "id": "IDEA-005",
+   "title": "Advanced CSS Techniques & Responsive Design",
+   "dept": "WEB",
+   "status": "new",
+   "state": "open",
+   "month": null,
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "name": "Siji",
+   "votes": 0
+  },
+  {
+   "number": 76,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/76",
+   "id": "IDEA-004",
+   "title": "Shopify App Development",
+   "dept": "WEB",
+   "status": "new",
+   "state": "open",
+   "month": null,
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "name": "Siji",
+   "votes": 0
+  },
+  {
+   "number": 75,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/75",
+   "id": "IDEA-003",
+   "title": "Web Accessibility (WCAG)",
+   "dept": "WEB",
+   "status": "new",
+   "state": "open",
+   "month": null,
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "name": "Siji",
+   "votes": 0
+  },
+  {
+   "number": 74,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/74",
+   "id": "IDEA-002",
+   "title": "Data Analytics and Business Intelligence in Modern Organizations",
+   "dept": "WEB",
+   "status": "new",
+   "state": "open",
+   "month": null,
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "name": "Albert",
+   "votes": 0
+  },
+  {
+   "number": 73,
+   "url": "https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/73",
+   "id": "IDEA-001",
+   "title": "Generative AI in Software Development",
+   "dept": "WEB",
+   "status": "new",
+   "state": "open",
+   "month": null,
+   "flags": [
+    "imported"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "name": "Albert",
+   "votes": 0
+  }
+ ]
+}
