@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-05T18:29:59.975Z",
- "today": "2026-12-05",
+ "generatedAt": "2026-12-05T18:37:09.635Z",
+ "today": "2026-12-06",
  "currentMonth": "2026-12",
  "months": [
   "2026-10",
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
  "org": "Planet Media",
  "repo": "Abhi142-web/Researach-dashboard-planet-media-",
@@ -110,8 +111,8 @@
    "leads": [
     "Aswin Raj"
    ],
-   "topics": 2,
-   "planned": 2,
+   "topics": 3,
+   "planned": 1,
    "submissions": 8,
    "contributors": 6,
    "awaiting": 0,
@@ -137,8 +138,8 @@
    "leads": [
     "Vedamalika PB"
    ],
-   "topics": 2,
-   "planned": 2,
+   "topics": 3,
+   "planned": 1,
    "submissions": 2,
    "contributors": 1,
    "awaiting": 0,
@@ -149,12 +150,21 @@
   {
    "code": "ADS",
    "name": "Paid Ads",
-   "members": 0,
-   "people": [],
-   "team": [],
+   "members": 1,
+   "people": [
+    "Abhijai J"
+   ],
+   "team": [
+    {
+     "name": "Abhijai J",
+     "email": false,
+     "github": "",
+     "lead": false
+    }
+   ],
    "leads": [],
-   "topics": 1,
-   "planned": 2,
+   "topics": 2,
+   "planned": 1,
    "submissions": 1,
    "contributors": 1,
    "awaiting": 0,
@@ -222,8 +232,8 @@
    "leads": [
     "Anupa Sebastian"
    ],
-   "topics": 7,
-   "planned": 2,
+   "topics": 8,
+   "planned": 1,
    "submissions": 7,
    "contributors": 5,
    "awaiting": 0,
@@ -256,8 +266,8 @@
    "leads": [
     "Sumesh Kumar"
    ],
-   "topics": 1,
-   "planned": 2,
+   "topics": 2,
+   "planned": 1,
    "submissions": 2,
    "contributors": 2,
    "awaiting": 0,
@@ -290,8 +300,8 @@
    "leads": [
     "Anupa Sebastian"
    ],
-   "topics": 1,
-   "planned": 2,
+   "topics": 2,
+   "planned": 1,
    "submissions": 1,
    "contributors": 1,
    "awaiting": 0,
@@ -366,8 +376,8 @@
    "leads": [
     "Kenneth Joel"
    ],
-   "topics": 0,
-   "planned": 2,
+   "topics": 1,
+   "planned": 1,
    "submissions": 0,
    "contributors": 0,
    "awaiting": 0,
@@ -398,8 +408,8 @@
     }
    ],
    "leads": [],
-   "topics": 2,
-   "planned": 2,
+   "topics": 3,
+   "planned": 1,
    "submissions": 3,
    "contributors": 2,
    "awaiting": 3,
@@ -425,8 +435,8 @@
    "leads": [
     "Anupa Sebastian"
    ],
-   "topics": 1,
-   "planned": 2,
+   "topics": 2,
+   "planned": 1,
    "submissions": 1,
    "contributors": 1,
    "awaiting": 0,
@@ -459,8 +469,8 @@
    "leads": [
     "Sanpriya"
    ],
-   "topics": 1,
-   "planned": 2,
+   "topics": 2,
+   "planned": 1,
    "submissions": 1,
    "contributors": 1,
    "awaiting": 0,
@@ -486,8 +496,8 @@
    "leads": [
     "Sanpriya"
    ],
-   "topics": 1,
-   "planned": 2,
+   "topics": 2,
+   "planned": 1,
    "submissions": 1,
    "contributors": 1,
    "awaiting": 0,
@@ -518,8 +528,8 @@
    "people": [],
    "team": [],
    "leads": [],
-   "topics": 0,
-   "planned": 2,
+   "topics": 1,
+   "planned": 1,
    "submissions": 0,
    "contributors": 0,
    "awaiting": 0,
@@ -534,8 +544,8 @@
    "people": [],
    "team": [],
    "leads": [],
-   "topics": 0,
-   "planned": 2,
+   "topics": 1,
+   "planned": 1,
    "submissions": 0,
    "contributors": 0,
    "awaiting": 0,
@@ -569,7 +579,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 44,
@@ -577,7 +587,7 @@
    "id": "RES-SHP-001",
    "title": "Shopify App Development",
    "dept": "SHP",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -586,16 +596,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research Shopify APIs, app extensions and custom app development to build additional functionality for Shopify stores.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 0,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 43,
@@ -621,7 +631,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 42,
@@ -629,7 +639,7 @@
    "id": "RES-QA-001",
    "title": "API & Integration Testing",
    "dept": "QA",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -638,16 +648,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research methods to test API endpoints, data exchanges, third-party integrations and application functionality.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 0,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 41,
@@ -673,7 +683,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 40,
@@ -681,7 +691,7 @@
    "id": "RES-OPS-002",
    "title": "Internal Workflow & Approval Automation",
    "dept": "OPS",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -690,16 +700,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research and implement automated internal requests, approvals, documentation and recurring operational activities.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 1,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 39,
@@ -725,7 +735,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 38,
@@ -733,7 +743,7 @@
    "id": "RES-HR-002",
    "title": "Employee Skill Mapping & Development Framework",
    "dept": "HR",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -742,16 +752,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Develop a structured process to identify skill gaps, training requirements and employee development opportunities.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 2,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 37,
@@ -777,7 +787,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 36,
@@ -785,7 +795,7 @@
    "id": "RES-PM-002",
    "title": "Automated Project Documentation & Knowledge Management",
    "dept": "PM",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -794,16 +804,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research ways to automate project documentation, meeting records, task handover notes, decision tracking and knowledge retrieval using AI.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 1,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 35,
@@ -829,7 +839,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 34,
@@ -837,7 +847,7 @@
    "id": "RES-CLD-003",
    "title": "Cloud Infrastructure Monitoring Dashboard",
    "dept": "CLD",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -846,16 +856,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Develop a centralised internal dashboard to monitor servers, hosting accounts, resource usage and uptime.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 2,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 33,
@@ -881,7 +891,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 32,
@@ -889,7 +899,7 @@
    "id": "RES-BIZ-001",
    "title": "API Integration & Development Automation",
    "dept": "BIZ",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -898,16 +908,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research reusable API integration methods, automated testing and tools to reduce repetitive software development work.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 8,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 31,
@@ -933,7 +943,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 30,
@@ -941,7 +951,7 @@
    "id": "RES-UX-002",
    "title": "UI/UX Design & Review Automation",
    "dept": "UX",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -950,16 +960,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research tools and processes to improve prototyping, design reviews, feedback collection and design handovers.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 2,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 29,
@@ -985,7 +995,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 28,
@@ -993,7 +1003,7 @@
    "id": "RES-CRE-002",
    "title": "AI-Powered Creative Production Workflow",
    "dept": "CRE",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1002,16 +1012,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research AI tools to improve the internal production of images, videos, advertisements and other creative assets.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 2,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 27,
@@ -1037,7 +1047,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 26,
@@ -1045,7 +1055,7 @@
    "id": "RES-WEB-008",
    "title": "Website Performance & Quality Assurance Framework",
    "dept": "WEB",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1054,16 +1064,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Develop standardised testing for website speed, mobile responsiveness, functionality, accessibility and technical quality before delivery.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 7,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 25,
@@ -1083,13 +1093,13 @@
    "start": "",
    "due": "",
    "assigned": false,
-   "members": 0,
+   "members": 1,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 24,
@@ -1097,7 +1107,7 @@
    "id": "RES-ADS-002",
    "title": "Paid Ads Reporting & Campaign Management Automation",
    "dept": "ADS",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1106,16 +1116,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research ways to automate campaign reporting, performance tracking, routine checks and internal campaign management activities.",
-   "start": "",
-   "due": "",
-   "assigned": false,
-   "members": 0,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
+   "members": 1,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 23,
@@ -1141,7 +1151,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 22,
@@ -1149,7 +1159,7 @@
    "id": "RES-SOC-003",
    "title": "Social Media Content Production & Reporting Automation",
    "dept": "SOC",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1158,16 +1168,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research ways to streamline content planning, approvals, scheduling, performance reporting and repetitive activities.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 1,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 21,
@@ -1193,7 +1203,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2026-12-09"
   },
   {
    "number": 20,
@@ -1201,7 +1211,7 @@
    "id": "RES-SEO-003",
    "title": "SEO Research & Reporting Automation",
    "dept": "SEO",
-   "status": "planned",
+   "status": "open",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1210,16 +1220,16 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "objective": "Research ways to automate keyword research, website audits, competitor analysis, reporting and routine SEO activities.",
-   "start": "",
-   "due": "",
-   "assigned": false,
+   "start": "2026-12-06",
+   "due": "2026-12-31",
+   "assigned": true,
    "members": 6,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-08"
+   "leadDue": "2027-01-03"
   },
   {
    "number": 19,
@@ -1707,7 +1717,7 @@
    "start": "2026-11-11",
    "due": "2026-11-25",
    "assigned": true,
-   "members": 0,
+   "members": 1,
    "submissions": 1,
    "approved": 0,
    "withLead": 0,
@@ -1748,7 +1758,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 71,
@@ -1780,7 +1790,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 70,
@@ -1812,7 +1822,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 69,
@@ -1884,7 +1894,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 67,
@@ -1916,7 +1926,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 66,
@@ -2028,7 +2038,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 63,
@@ -2092,7 +2102,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 61,
@@ -2124,7 +2134,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 60,
@@ -2156,7 +2166,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 59,
@@ -2188,7 +2198,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 58,
@@ -2220,7 +2230,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 57,
@@ -2253,7 +2263,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 56,
@@ -2285,7 +2295,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 55,
@@ -2317,7 +2327,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 54,
@@ -2349,7 +2359,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 53,
@@ -2381,7 +2391,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 52,
@@ -2446,7 +2456,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 50,
@@ -2510,7 +2520,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 48,
@@ -2542,7 +2552,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 47,
@@ -2574,7 +2584,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   },
   {
    "number": 46,
@@ -2606,7 +2616,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 0
+   "waitingDays": 1
   }
  ],
  "leadSummaries": [],
