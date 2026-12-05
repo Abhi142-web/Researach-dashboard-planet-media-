@@ -1,0 +1,30 @@
+name: R&D intake
+# Gives new topics/submissions/ideas/developments their IDs, labels, receipts and trackers.
+on:
+  issues:
+    types: [opened, edited, reopened]
+permissions:
+  issues: write
+  contents: write  # team changes update config/team.csv
+  actions: write
+concurrency:
+  group: rnd-issue-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  intake:
+    if: contains(join(github.event.issue.labels.*.name, ','), 'type:') && github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install email library
+        run: npm install --omit=dev --no-audit --no-fund --loglevel=error
+      - uses: actions/github-script@v7
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+        with:
+          script: |
+            await require(process.env.GITHUB_WORKSPACE + '/scripts/intake.js')({ github, context });

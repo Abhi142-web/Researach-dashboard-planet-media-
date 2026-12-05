@@ -1,0 +1,27 @@
+name: R&D daily reminders
+# 09:00 IST every day: opens scheduled topics, checkpoint + due-soon nudges, closes overdue topics.
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+permissions:
+  issues: write
+  contents: read
+  actions: write
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install email library
+        run: npm install --omit=dev --no-audit --no-fund --loglevel=error
+      - uses: actions/github-script@v7
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+        with:
+          script: |
+            await require(process.env.GITHUB_WORKSPACE + '/scripts/reminders.js')({ github, context });
