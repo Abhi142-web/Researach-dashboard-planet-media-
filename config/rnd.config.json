@@ -1,0 +1,101 @@
+{
+  "organisation": "Planet Media",
+  "timezone": "Asia/Kolkata",
+  "defaultCycleDays": 30,
+  "dueSoonDays": 2,
+  "reviewSlaDays": 5,
+  "reviewers": [],
+  "rubric": [
+    {
+      "key": "relevance",
+      "label": "Relevance to our work"
+    },
+    {
+      "key": "feasibility",
+      "label": "Feasibility & cost"
+    },
+    {
+      "key": "evidence",
+      "label": "Evidence & sources"
+    },
+    {
+      "key": "impact",
+      "label": "Expected impact"
+    },
+    {
+      "key": "clarity",
+      "label": "Clarity of recommendation"
+    }
+  ],
+  "departments": [
+    {
+      "code": "SEO",
+      "name": "SEO"
+    },
+    {
+      "code": "SOC",
+      "name": "Social Media"
+    },
+    {
+      "code": "ADS",
+      "name": "Paid Ads"
+    },
+    {
+      "code": "WEB",
+      "name": "Website Development"
+    },
+    {
+      "code": "CRE",
+      "name": "Creative / Content"
+    },
+    {
+      "code": "UX",
+      "name": "UI/UX"
+    },
+    {
+      "code": "BIZ",
+      "name": "Business Solutions"
+    },
+    {
+      "code": "CLD",
+      "name": "Cloud & DevOps"
+    },
+    {
+      "code": "PM",
+      "name": "Project Management"
+    },
+    {
+      "code": "HR",
+      "name": "HR"
+    },
+    {
+      "code": "OPS",
+      "name": "Operations"
+    },
+    {
+      "code": "BD",
+      "name": "Business Development"
+    },
+    {
+      "code": "QA",
+      "name": "Software Testing / QA"
+    },
+    {
+      "code": "SHP",
+      "name": "Shopify Development"
+    }
+  ],
+  "email": {
+    "enabled": true,
+    "management": [],
+    "onTopicAssigned": true,
+    "ccManagementOnTopicAssigned": false,
+    "onDueSoon": true,
+    "onRevisionRequested": true,
+    "onNewSubmissionToLead": true,
+    "onTeamPackToLead": true,
+    "onLeadDecisionToMember": true,
+    "onLeadSummaryToManagement": true
+  },
+  "leadSummaryDays": 3
+}
