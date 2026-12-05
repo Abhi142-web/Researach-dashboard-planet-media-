@@ -1,0 +1,64 @@
+name: "👥 Team change (management / team leads)"
+description: Add, remove or update a person. The team list (config/team.csv) is updated automatically.
+title: "Team: "
+labels: ["type:team-change"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Management can change any department; team leads can change their own department. The change is applied within a minute and this issue closes itself.
+  - type: dropdown
+    id: action
+    attributes:
+      label: Change
+      options:
+        - Add person
+        - Update person
+        - Remove person
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Full name
+      placeholder: e.g. Cinderella Peter
+    validations:
+      required: true
+  - type: input
+    id: department
+    attributes:
+      label: Department(s)
+      description: "SEO, Social Media, Paid Ads, Website Development, Creative / Content, UI/UX, Business Solutions, Cloud & DevOps, Project Management, HR, Operations, Business Development, Software Testing / QA, Shopify Development. Two departments: separate with ;"
+      placeholder: SEO
+    validations:
+      required: false
+  - type: input
+    id: email
+    attributes:
+      label: Email
+      placeholder: name@planetmedia.in
+    validations:
+      required: false
+  - type: input
+    id: github
+    attributes:
+      label: GitHub username
+      description: Optional for members; needed for team leads to use /forward.
+    validations:
+      required: false
+  - type: dropdown
+    id: role
+    attributes:
+      label: Role
+      options:
+        - Member
+        - Team lead
+    validations:
+      required: false
+  - type: input
+    id: reason
+    attributes:
+      label: Note
+      placeholder: e.g. joined the SEO team on 1 Dec
+    validations:
+      required: false

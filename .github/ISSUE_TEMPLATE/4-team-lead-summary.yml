@@ -1,0 +1,66 @@
+name: "📋 Team lead summary (team leads)"
+description: Team leads only — one summary per topic for management, with the member research you're forwarding.
+title: "Team summary: "
+labels: ["type:lead-summary"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Tip:** open this from the **"Write the team summary"** link in your team pack (on the topic, or in your email) — the Research ID and forwarded submissions are filled in for you.
+        Only this summary and the research you forward go to management.
+  - type: input
+    id: research_id
+    attributes:
+      label: Research ID
+      placeholder: RES-SEO-005
+    validations:
+      required: true
+  - type: input
+    id: lead
+    attributes:
+      label: Team lead
+      placeholder: Your name
+    validations:
+      required: true
+  - type: textarea
+    id: forwarded
+    attributes:
+      label: Member research forwarded
+      description: The member submissions you found useful, as issue numbers, e.g. "#41 #44". Listing one here forwards it.
+      placeholder: "#41 #44"
+    validations:
+      required: false
+  - type: textarea
+    id: findings
+    attributes:
+      label: Key findings across the team
+      description: The best insights from your team, combined — not a copy of every submission.
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Team recommendation to management
+      description: What should we do? Tool, pilot scope, owner, timeline, how we'll measure it.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks, costs & effort
+    validations:
+      required: false
+  - type: textarea
+    id: support
+    attributes:
+      label: Decision / support needed from management
+      description: Budget, tools, time, another team's help — what exactly are you asking for?
+    validations:
+      required: false
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Team summary document / PPT
+      description: "📎 Optional. Drag & drop a combined deck or paste a link."
+    validations:
+      required: false

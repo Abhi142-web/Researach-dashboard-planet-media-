@@ -1,0 +1,92 @@
+name: "🎯 Research topic (management)"
+description: Management only — assign a research topic to a department. The system gives it an ID and notifies the team.
+title: "Topic: "
+labels: ["type:topic"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One topic per department per month. Leave dates empty to open it for the whole month (from the 1st or today, due on the last day). Set a future start date and it opens itself that morning.
+        Team members: please suggest topics with the **💡 Idea** form instead.
+  - type: dropdown
+    id: department
+    attributes:
+      label: Department
+      options:
+        - SEO
+        - Social Media
+        - Paid Ads
+        - Website Development
+        - Creative / Content
+        - UI/UX
+        - Business Solutions
+        - Cloud & DevOps
+        - Project Management
+        - HR
+        - Operations
+        - Business Development
+        - Software Testing / QA
+        - Shopify Development
+    validations:
+      required: true
+  - type: input
+    id: month
+    attributes:
+      label: Month
+      description: One topic per department per month, e.g. December 2026 (or 2026-12)
+      placeholder: "December 2026"
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Research topic
+      placeholder: e.g. SEO Research & Reporting Automation
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Research objective
+      description: What problem should this research help us solve?
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Key questions to answer
+      placeholder: |
+        - Which tools...?
+        - What would it cost...?
+    validations:
+      required: false
+  - type: input
+    id: expected_output
+    attributes:
+      label: Expected output
+      placeholder: e.g. 10-slide PPT with a tool comparison and pilot plan
+    validations:
+      required: false
+  - type: input
+    id: start
+    attributes:
+      label: Start date
+      description: YYYY-MM-DD. Empty = start of the month (or today).
+      placeholder: "2026-12-01"
+    validations:
+      required: false
+  - type: input
+    id: due
+    attributes:
+      label: Due date
+      description: YYYY-MM-DD. Empty = last day of the month.
+      placeholder: "2026-12-15"
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: Reference material
+      description: "📎 Optional. Drag & drop briefs or examples, or paste links."
+    validations:
+      required: false

@@ -1,0 +1,64 @@
+name: "💡 Idea / topic suggestion"
+description: Suggest a research topic or improvement. The team can 👍 vote and management can convert it into a topic.
+title: "Idea: "
+labels: ["type:idea"]
+body:
+  - type: dropdown
+    id: department
+    attributes:
+      label: Department
+      options:
+        - SEO
+        - Social Media
+        - Paid Ads
+        - Website Development
+        - Creative / Content
+        - UI/UX
+        - Business Solutions
+        - Cloud & DevOps
+        - Project Management
+        - HR
+        - Operations
+        - Business Development
+        - Software Testing / QA
+        - Shopify Development
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Your name
+    validations:
+      required: true
+  - type: input
+    id: idea
+    attributes:
+      label: Suggested research / improvement
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected benefit
+    validations:
+      required: false
+  - type: input
+    id: output
+    attributes:
+      label: Suggested output
+      placeholder: e.g. SOP, dashboard, checklist, tool
+    validations:
+      required: false
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Attachments
+      description: "📎 Optional. Drag & drop files or paste links."
+    validations:
+      required: false

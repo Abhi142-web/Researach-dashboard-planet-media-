@@ -1,0 +1,99 @@
+name: "📝 Research submission"
+description: Submit your research (or your Day-15 checkpoint) for a topic your department was given.
+title: "Submission: "
+labels: ["type:submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Tip:** open this form from the **"Submit your research"** link on your topic — the Research ID is then filled in for you.
+        One submission per person per topic. To update it later, **edit this issue** or add a comment (you can attach files to comments too).
+  - type: input
+    id: research_id
+    attributes:
+      label: Research ID
+      description: The topic's ID, e.g. RES-SEO-004. It is shown in the topic title.
+      placeholder: RES-SEO-004
+    validations:
+      required: true
+  - type: input
+    id: researcher
+    attributes:
+      label: Your name
+      placeholder: e.g. Kukku Paul
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Submission stage
+      description: Use "Day-15 checkpoint" for progress and blockers; switch it to "Final" (edit the issue) when complete.
+      options:
+        - Final
+        - Day-15 checkpoint
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: insights
+    attributes:
+      label: Top 3-5 insights
+      description: Short numbered points. What did you learn that matters for us?
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: opportunities
+    attributes:
+      label: Major opportunities
+      description: Where could this save time, improve quality or win/keep clients?
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Major risks
+      description: Costs, limitations, privacy/security, adoption risks.
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommended direction
+      description: What should we actually do next? Be specific — pilot size, tool, owner, timeline.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Research document / PPT
+      description: "📎 **Drag & drop your PPT / PDF / DOCX here** (up to 25 MB each) or paste a Google Drive/Docs link. Make sure Drive links are shared with the company."
+      placeholder: Drop files here or paste links
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources & references
+      description: Links to where the information came from.
+    validations:
+      required: false
+  - type: textarea
+    id: blockers
+    attributes:
+      label: Blockers / help needed
+      description: Optional. Anything you need from management or another team.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I researched this topic independently and the content is my own summary.
+          required: true
+        - label: My attachment/link opens for anyone in the company.
+          required: true

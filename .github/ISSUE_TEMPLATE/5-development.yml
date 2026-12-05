@@ -1,0 +1,121 @@
+name: "🛠️ Development / implementation"
+description: Track a development that came out of approved research. (Reviewers can also create these with /develop.)
+title: "Development: "
+labels: ["type:development"]
+body:
+  - type: input
+    id: linked
+    attributes:
+      label: Linked research ID
+      placeholder: RES-SEO-002
+    validations:
+      required: true
+  - type: dropdown
+    id: department
+    attributes:
+      label: Department
+      options:
+        - SEO
+        - Social Media
+        - Paid Ads
+        - Website Development
+        - Creative / Content
+        - UI/UX
+        - Business Solutions
+        - Cloud & DevOps
+        - Project Management
+        - HR
+        - Operations
+        - Business Development
+        - Software Testing / QA
+        - Shopify Development
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Development / implementation
+      placeholder: e.g. Content Performance Intelligence Dashboard
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Dashboard
+        - Report
+        - Excel / Sheet tool
+        - SOP / Process
+        - Template
+        - Automation
+        - Software feature
+        - Client implementation
+        - Framework / Checklist
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Problem it solves
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Owner
+    validations:
+      required: true
+  - type: input
+    id: support
+    attributes:
+      label: Build support
+      description: Person/team helping to build it, if any.
+    validations:
+      required: false
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Data / inputs required
+      description: Sources, fields, definitions, samples, access needed. The originating department prepares these.
+    validations:
+      required: true
+  - type: dropdown
+    id: handover
+    attributes:
+      label: Data handover status
+      options:
+        - Not started
+        - In progress
+        - Ready for build
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected improvement
+      description: Internal and client impact. How will we measure it?
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Target completion date
+      placeholder: "2026-12-30"
+    validations:
+      required: false
+  - type: textarea
+    id: demo
+    attributes:
+      label: Output / demo link
+      description: "📎 Drag & drop files or paste links (can be added later)."
+    validations:
+      required: false
+  - type: textarea
+    id: result
+    attributes:
+      label: Measurement / result
+      description: Fill in when complete — what actually improved?
+    validations:
+      required: false
