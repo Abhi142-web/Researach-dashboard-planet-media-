@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R&amp;D Dashboard</title>
+<style>
+  :root { color-scheme: light;
+    --bg: #fafaf8; --surface: #ffffff; --line: #e4e4e0; --ink: #191919; --ink-2: #666666; --ink-3: #8a8a8a;
+    --accent: #257de0; --accent-soft: #e8f1fc; --track: #ececea;
+    --good: #0aac23; --warn: #fbb315; --serious: #ee6a18; --crit: #d8312b; --neutral: #9a9a9a;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: inherit; }
+  header { padding: 28px 32px 8px; display: flex; flex-wrap: wrap; gap: 16px; align-items: end; justify-content: space-between; }
+  h1 { margin: 0; font-size: 22px; letter-spacing: -0.01em; }
+  .sub { color: var(--ink-2); font-size: 13px; margin-top: 2px; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn { text-decoration: none; padding: 7px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); font-weight: 500; font-size: 13px; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .filters { display: flex; gap: 8px; padding: 8px 32px 0; flex-wrap: wrap; align-items: center; }
+  select, input[type=search] { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+  input[type=search] { min-width: 220px; }
+  main { padding: 16px 32px 48px; display: grid; gap: 16px; grid-template-columns: repeat(12, 1fr); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; min-width: 0; }
+  .card h2 { font-size: 14px; margin: 0 0 12px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .card h2 small { color: var(--ink-3); font-weight: 400; font-size: 12px; }
+  .span-12 { grid-column: span 12; } .span-7 { grid-column: span 7; } .span-5 { grid-column: span 5; } .span-6 { grid-column: span 6; }
+  @media (max-width: 1000px) { .span-7, .span-5, .span-6 { grid-column: span 12; } header, .filters, main { padding-left: 16px; padding-right: 16px; } }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  .kpi .v { font-size: 28px; font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .kpi .l { color: var(--ink-2); font-size: 12px; }
+  .kpi .n { color: var(--ink-3); font-size: 12px; margin-top: 2px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; color: var(--ink-2); font-weight: 500; font-size: 12px; padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  td { padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .scroll { overflow: auto; max-height: 440px; }
+  .id { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ink-2); white-space: nowrap; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; white-space: nowrap; color: var(--ink); }
+  .pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--neutral)); flex: none; }
+  .flag { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 6px; background: var(--track); color: var(--ink-2); margin: 0 4px 2px 0; }
+  .flag.warn { background: color-mix(in srgb, var(--crit) 14%, transparent); color: var(--ink); }
+  .topic { padding: 12px 0; border-bottom: 1px solid var(--line); display: grid; gap: 6px; }
+  .topic:last-child { border-bottom: 0; }
+  .topic .row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .topic a { text-decoration: none; font-weight: 550; }
+  .topic a:hover { text-decoration: underline; }
+  .meta { color: var(--ink-2); font-size: 12px; white-space: nowrap; }
+  .bar { height: 8px; background: var(--track); border-radius: 4px; overflow: hidden; }
+  .bar > span { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
+  .hbars { display: grid; gap: 6px; }
+  .hb { display: grid; grid-template-columns: 150px 1fr 40px; gap: 10px; align-items: center; font-size: 13px; padding: 2px 0; border-radius: 6px; }
+  .hb:hover { background: var(--accent-soft); }
+  .hb .track { height: 14px; position: relative; }
+  .hb .fill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); border-radius: 0 4px 4px 0; min-width: 2px; }
+  .hb .lbl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-2); }
+  .hb .val { text-align: right; font-variant-numeric: tabular-nums; }
+  .kanban { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .col { background: var(--bg); border-radius: 8px; padding: 10px; min-height: 80px; }
+  .col h3 { margin: 0 0 8px; font-size: 12px; color: var(--ink-2); font-weight: 500; display: flex; justify-content: space-between; }
+  .dev { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px; font-size: 12px; margin-bottom: 6px; }
+  .dev a { text-decoration: none; font-weight: 550; }
+  .empty { color: var(--ink-3); font-size: 13px; padding: 8px 0; }
+  #tip { position: fixed; pointer-events: none; background: var(--ink); color: var(--surface); font-size: 12px; padding: 6px 8px; border-radius: 6px; opacity: 0; transition: opacity .1s; z-index: 10; max-width: 280px; }
+  .tabs { display: flex; gap: 4px; }
+  .tabs button { font: inherit; font-size: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 6px; padding: 3px 8px; cursor: pointer; }
+  .tabs button[aria-pressed=true] { background: var(--accent-soft); color: var(--ink); border-color: var(--accent); }
+
+  /* ---- pop-up forms ---- */
+  .btn { cursor: pointer; font-family: inherit; color: var(--ink); }
+  .btn.primary { color: #fff; }
+  .btn.sm { padding: 4px 10px; font-size: 12px; }
+  dialog.modal { width: min(760px, calc(100vw - 24px)); max-height: calc(100vh - 32px); padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); box-shadow: 0 24px 60px rgba(0,0,0,.25); }
+  dialog.modal::backdrop { background: rgba(30,30,30,.22); }
+  dialog.modal form, dialog.modal .done { display: flex; flex-direction: column; max-height: calc(100vh - 34px); }
+  .mh { display: flex; justify-content: space-between; align-items: start; gap: 12px; padding: 18px 22px 12px; border-bottom: 1px solid var(--line); }
+  .mh h2 { margin: 0; font-size: 18px; }
+  .mh p { margin: 4px 0 0; color: var(--ink-2); font-size: 13px; }
+  .x { border: 0; background: none; font-size: 24px; line-height: 1; color: var(--ink-2); cursor: pointer; width: 36px; height: 36px; border-radius: 8px; }
+  .x:hover { background: var(--track); }
+  .mb { padding: 16px 22px; overflow: auto; display: grid; gap: 14px; }
+  .mf { display: flex; gap: 8px; justify-content: flex-end; align-items: center; padding: 12px 22px; border-top: 1px solid var(--line); flex-wrap: wrap; }
+  .mf .err { margin-right: auto; color: var(--crit); font-size: 13px; }
+  .fld { display: grid; gap: 4px; align-content: start; }
+  .fld > span { font-weight: 550; font-size: 13px; }
+  .fld > span i { color: var(--crit); font-style: normal; }
+  .fld small { color: var(--ink-2); font-size: 12px; }
+  .fld input, .fld select, .fld textarea { font: inherit; font-size: 16px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); width: 100%; }
+  .fld textarea { resize: vertical; min-height: 64px; }
+  .fld input:focus, .fld select:focus, .fld textarea:focus, .drop:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .fld.bad input, .fld.bad select, .fld.bad textarea, .fld.bad .drop { border-color: var(--crit); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 600px) { .two { grid-template-columns: 1fr; } }
+  .topicinfo { background: var(--accent-soft); border-radius: 8px; padding: 10px 12px; font-size: 13px; color: var(--ink); }
+  .topicinfo:empty { display: none; }
+  .drop { border: 1.5px dashed var(--line); border-radius: 10px; padding: 18px; text-align: center; color: var(--ink-2); background: var(--bg); cursor: pointer; transition: border-color .1s, background .1s; }
+  .drop.over { border-color: var(--accent); background: var(--accent-soft); color: var(--ink); }
+  .drop b { color: var(--accent); }
+  .files { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 4px; }
+  .files li { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: var(--track); border-radius: 6px; padding: 5px 8px; font-size: 13px; }
+  .files li button { border: 0; background: none; color: var(--ink-2); cursor: pointer; font-size: 16px; }
+  .chk { display: flex; gap: 8px; align-items: start; font-size: 14px; }
+  .chk input { width: 18px; height: 18px; margin-top: 2px; flex: none; }
+  .steps { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+  .note { font-size: 13px; color: var(--ink-2); background: var(--track); border-radius: 8px; padding: 10px 12px; }
+  .topic .row .btn.sm { flex: none; }
+  table.clickable tr[data-open] { cursor: pointer; }
+  table.clickable tr[data-open]:hover td { background: var(--accent-soft); }
+  .tlink { font-weight: 550; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .topic .tbtn { background: none; border: 0; padding: 0; font: inherit; font-weight: 550; color: var(--ink); cursor: pointer; text-align: left; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .detail h3 { margin: 0 0 4px; font-size: 13px; color: var(--ink-2); font-weight: 600; }
+  .detail .txt { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; line-height: 1.55; }
+  .detail .txt a { color: var(--accent); }
+  .detail .empty-ans { color: var(--ink-3); font-style: italic; }
+  .facts { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--ink-2); }
+  .facts b { color: var(--ink); font-weight: 550; }
+  .rev { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 6px; font-size: 13px; }
+  .stars { color: #e8a400; letter-spacing: 1px; }
+  .attach-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  .attach-list a { text-decoration: none; }
+  .mgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+  .mcell { border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; gap: 6px; align-content: start; }
+  .mcell.todo { border-style: dashed; background: var(--bg); }
+  .mcell .dn { font-weight: 600; font-size: 13px; display: flex; justify-content: space-between; gap: 6px; }
+  .mcell .tt { font-size: 13px; }
+  .mcell .sg { font-size: 12px; color: var(--ink-2); }
+  .mcell .btn { justify-self: start; }
+  .people { display: flex; flex-wrap: wrap; gap: 6px; }
+  .person { font-size: 12px; padding: 3px 8px; border-radius: 999px; background: var(--track); white-space: nowrap; }
+  .person.noemail { background: none; border: 1px dashed var(--serious); }
+  .person i { font-style: normal; color: var(--ink-3); }
+  footer { color: var(--ink-3); font-size: 12px; padding: 0 32px 32px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="title">R&amp;D Dashboard</h1>
+    <div class="sub" id="updated">Loading…</div>
+  </div>
+  <div class="actions" id="actions"></div>
+</header>
+<div class="filters">
+  <select id="fDept" aria-label="Department"><option value="">All departments</option></select>
+  <select id="fCycle" aria-label="Month"><option value="">All months</option></select>
+  <input type="search" id="fText" placeholder="Search topic, person, ID…" aria-label="Search">
+</div>
+<main>
+  <section class="span-12 kpis" id="kpis"></section>
+
+  <section class="card span-12" id="monthCard">
+    <h2><span id="monthHead"></span> <small>one topic per department per month · due on the last day, checkpoint on the 15th</small></h2>
+    <div class="mgrid" id="monthGrid"></div>
+  </section>
+
+  <section class="card span-7">
+    <h2>Open topics <small>participation = submitted ÷ department members</small></h2>
+    <div id="topics"></div>
+  </section>
+  <section class="card span-5">
+    <h2>Submissions by department <small id="byDeptNote"></small></h2>
+    <div class="hbars" id="byDept"></div>
+  </section>
+
+  <section class="card span-12">
+    <h2 id="subsHead">All submissions <small id="subsCount"></small>
+      <span class="tabs" id="subTabs">
+        <button data-f="" aria-pressed="true">All</button>
+        <button data-f="forwarded" aria-pressed="false">Forwarded</button>
+        <button data-f="needs-attachment" aria-pressed="false">Missing attachment</button>
+        <button data-f="decided" aria-pressed="false">Decided</button>
+      </span>
+    </h2>
+    <div style="overflow-x:auto"><table id="subs" class="clickable"></table></div>
+  </section>
+
+  <section class="card span-6">
+    <h2>Waiting for team leads <small>leads: /forward · /revise · /notuseful</small></h2>
+    <div class="scroll"><table id="leadQueue" class="clickable"></table></div>
+  </section>
+  <section class="card span-6">
+    <h2>Management review <small>team summaries · and research from teams without a lead</small></h2>
+    <div class="scroll"><table id="queue" class="clickable"></table></div>
+  </section>
+
+  <section class="card span-12" id="teamCard">
+    <h2><span>Team by department</span> <span class="people" style="align-items:center"><small id="teamNote"></small><button class="btn sm primary" data-addperson="">+ Add person</button></span></h2>
+    <div class="mgrid" id="teamGrid"></div>
+  </section>
+
+  <section class="card span-12">
+    <h2>Development pipeline <small>from approved research to measured result</small></h2>
+    <div class="kanban" id="kanban"></div>
+  </section>
+
+  <section class="card span-7">
+    <h2>Departments</h2>
+    <div class="scroll"><table id="depts"></table></div>
+  </section>
+  <section class="card span-5">
+    <h2>Top ideas <small>vote with 👍 on the issue</small></h2>
+    <div class="scroll"><table id="ideas"></table></div>
+  </section>
+
+</main>
+<footer id="foot"></footer>
+<div id="tip" role="tooltip"></div>
+<dialog class="modal" id="dlg" aria-labelledby="dlgTitle"></dialog>
+<datalist id="people"></datalist>
+
+
+<script>
+const STATUS_COLOR = {
+  planned: 'var(--neutral)', open: 'var(--accent)', 'under-review': 'var(--warn)', decided: 'var(--good)',
+  'with-lead': 'var(--warn)', forwarded: 'var(--good)', 'not-forwarded': 'var(--neutral)', disapproved: 'var(--crit)',
+  submitted: 'var(--accent)', 'revision-required': 'var(--serious)', approved: 'var(--good)', combined: 'var(--good)',
+  'keep-for-future': 'var(--neutral)', 'no-action': 'var(--crit)', 'data-collection': 'var(--warn)', 'ready-for-build': 'var(--accent)',
+  'in-progress': 'var(--accent)', testing: 'var(--warn)', completed: 'var(--good)', 'carried-forward': 'var(--neutral)',
+  new: 'var(--neutral)', shortlisted: 'var(--accent)', converted: 'var(--good)', parked: 'var(--neutral)',
+};
+const DEV_COLS = ['planned', 'data-collection', 'ready-for-build', 'in-progress', 'testing', 'completed'];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = (iso) => iso ? new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: '2-digit', month: 'short', timeZone: 'UTC' }) : '—';
+let D, subFilter = '';
+
+const pill = (s) => `<span class="pill" style="--c:${STATUS_COLOR[s] || 'var(--neutral)'}">${esc(D.statusText[s] || s || '—')}</span>`;
+const flags = (f) => (f || []).filter((x) => !['imported', 'checkpoint-reminded', 'due-soon-reminded'].includes(x))
+  .map((x) => `<span class="flag ${/attachment|overdue|late|incomplete/.test(x) ? 'warn' : ''}">${esc(x.replace(/-/g, ' '))}</span>`).join('');
+const link = (x, text) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+const deptName = (c) => (D.departments.find((d) => d.code === c) || {}).name || c;
+
+function filt(list) {
+  const dept = fDept.value, cyc = fCycle.value, q = fText.value.trim().toLowerCase();
+  return list.filter((x) => (!dept || x.dept === dept) && (!cyc || x.month === cyc) &&
+    (!q || [x.id, x.title, x.researcher, x.name, x.owner, deptName(x.dept)].join(' ').toLowerCase().includes(q)));
+}
+
+function render() {
+  const topics = filt(D.topics), subs = filt(D.submissions), devs = filt(D.developments), ideas = filt(D.ideas);
+  const open = topics.filter((t) => t.status === 'open').sort((a, b) => (a.due || '').localeCompare(b.due || ''));
+  const waiting = subs.filter((s) => ['submitted', 'under-review'].includes(s.status));
+  const decided = subs.filter((s) => ['approved', 'combined'].includes(s.status));
+  const scored = subs.filter((s) => s.score != null);
+  const noAtt = subs.filter((s) => s.flags.includes('needs-attachment'));
+
+  const cm = D.currentMonth;
+  monthHead.textContent = `${monthName(cm)} topics — ${monthAssigned().length} of ${activeDepts().length} departments assigned`;
+  monthGrid.innerHTML = activeDepts().filter((d) => !fDept.value || d.code === fDept.value).map((d) => {
+    const t = monthAssigned().find((x) => x.dept === d.code);
+    if (t) return `<div class="mcell"><div class="dn"><span>${esc(d.name)}</span>${pill(t.status)}</div><div class="tt"><span class="id">${esc(t.id)}</span> ${esc(t.title)}</div><div class="sg">Due ${fmt(t.due)} · ${t.submissions}/${t.members} submitted${(d.leads || []).length ? `<br>Lead ${esc(d.leads.join(', '))}: ${t.withLead} to review · ${t.forwarded} forwarded · summary ${t.leadSummary ? '✓' : 'not yet'}` : ''}</div><div class="people">${t.status === 'open' ? `<button class="btn sm" data-submit="${esc(t.id)}">Submit research</button>` : ''}<button class="btn sm" data-pack="${esc(t.id)}">Team pack</button></div></div>`;
+    const sug = suggestionFor(d.code);
+    return `<div class="mcell todo"><div class="dn"><span>${esc(d.name)}</span><span class="pill" style="--c:var(--neutral)">Not assigned</span></div>${sug ? `<div class="sg">Suggested: ${esc(sug.title)}</div>` : '<div class="sg">No suggestion in the topic library</div>'}<button class="btn sm primary" data-assign="${esc(d.code)}">Assign topic</button></div>`;
+  }).join('');
+
+  const allPeople = D.departments.flatMap((d) => d.team || []);
+  const withEmail = allPeople.filter((p) => p.email).length;
+  teamNote.textContent = `${allPeople.length} people · ${withEmail} with email on file · click a name to edit or remove`;
+  teamGrid.innerHTML = D.departments.filter((d) => ((d.team || []).length || ['SEO','SOC','ADS','WEB','CRE','UX','BIZ','CLD','PM','HR','OPS'].includes(d.code)) && (!fDept.value || d.code === fDept.value)).map((d) =>
+    `<div class="mcell"><div class="dn"><span>${esc(d.name)}</span><span class="people" style="align-items:center"><span class="meta">${d.team.length}</span><button class="btn sm" data-addperson="${esc(d.code)}" title="Add someone to ${esc(d.name)}">+ Add</button></span></div>${(d.leads || []).length ? '' : '<div class="sg">No team lead set — research goes straight to management</div>'}<div class="people">${d.team.slice().sort((a, b) => b.lead - a.lead).map((p) =>
+      `<span class="person ${p.email ? '' : 'noemail'}" role="button" tabindex="0" style="cursor:pointer" data-person="${esc(p.name)}" data-pdept="${esc(d.code)}" ${p.lead ? 'style="background:var(--accent-soft);border:1px solid var(--accent)"' : ''} data-tip="Click to edit or remove · ${p.lead ? 'Team lead · ' : ''}${p.email ? 'Gets emails' : 'No email on file — will not receive emails'}${p.github ? ' · GitHub @' + esc(p.github) : (p.lead ? ' · needs a GitHub username to use lead commands' : '')}">${p.lead ? '★ ' : ''}${p.email ? '✉️ ' : ''}${esc(p.name)}${p.lead ? ' <i>lead</i>' : ''}${p.email ? '' : ' <i>no email</i>'}</span>`).join('')}</div></div>`).join('');
+
+  kpis.innerHTML = [
+    [`${monthName(D.currentMonth)} topics`, `${monthAssigned().length}/${activeDepts().length}`, monthAssigned().length ? 'departments assigned' : 'not assigned yet'],
+    ['Submissions', subs.length, `${new Set(subs.map((s) => s.researcher.toLowerCase())).size} people`],
+    ['With team leads', subs.filter((x) => x.status === 'with-lead').length, `${subs.filter((x) => x.status === 'forwarded').length} forwarded to management`],
+    ['Management queue', waiting.filter((x) => !leadsOf(x.dept).length).length + filt(D.leadSummaries || []).filter((x) => ['submitted', 'under-review'].includes(x.status)).length, `${filt(D.leadSummaries || []).length} team summaries`],
+    ['Approved / combined', decided.length, subs.length ? `${Math.round(decided.length / subs.length * 100)}% of submissions` : ''],
+    ['Developments', devs.filter((d) => d.status !== 'completed').length, `${devs.filter((d) => d.status === 'completed').length} completed`],
+    ['Avg review score', scored.length ? (scored.reduce((a, s) => a + s.score, 0) / scored.length).toFixed(1) : '—', scored.length ? `out of 5 · ${scored.length} scored` : 'no scores yet'],
+    ['Missing attachment', noAtt.length, 'need a file or link'],
+  ].map(([l, v, n]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="n">${esc(n)}</div></div>`).join('');
+
+  topicsEl.innerHTML = open.map((t) => {
+    const pct = t.members ? Math.min(100, Math.round(t.submissions / t.members * 100)) : 0;
+    const left = t.due ? Math.round((new Date(t.due) - new Date(D.today)) / 86400000) : null;
+    const dueTxt = left == null ? '' : left < 0 ? `${-left}d overdue` : left === 0 ? 'due today' : `${left}d left`;
+    return `<div class="topic"><div class="row"><div><span class="id">${esc(t.id)}</span> <button class="tbtn" data-topic="${esc(t.id)}" title="Show this topic's submissions">${esc(t.title)}</button></div><span class="meta">${esc(deptName(t.dept))} · ${fmt(t.due)} · ${dueTxt} <button class="btn sm" data-pack="${esc(t.id)}">Team pack</button> <button class="btn sm" data-submit="${esc(t.id)}">Submit</button></span></div>
+      <div class="row"><div class="bar" style="flex:1" data-tip="${t.submissions} of ${t.members || '?'} members submitted"><span style="width:${pct}%"></span></div><span class="meta">${t.submissions}${t.members ? ' / ' + t.members : ''}</span></div></div>`;
+  }).join('') || `<div class="empty">No topics open right now. ${monthName(D.currentMonth)} topics haven’t been assigned yet — use <b>Assign topic</b> above.</div>`;
+
+  const counts = D.departments.map((d) => ({ name: d.name, code: d.code, n: subs.filter((s) => s.dept === d.code).length, c: new Set(subs.filter((s) => s.dept === d.code).map((s) => s.researcher.toLowerCase())).size, m: d.members }))
+    .filter((d) => d.n > 0).sort((a, b) => b.n - a.n);
+  const max = Math.max(1, ...counts.map((c) => c.n));
+  byDept.innerHTML = counts.map((c) => `<div class="hb" data-tip="${esc(c.name)}: ${c.n} submissions from ${c.c} of ${c.m} members"><span class="lbl">${esc(c.name)}</span><span class="track"><span class="fill" style="width:${c.n / max * 100}%"></span></span><span class="val">${c.n}</span></div>`).join('') || '<div class="empty">No submissions match.</div>';
+
+  const lsAll = filt(D.leadSummaries || []);
+  const mq = lsAll.filter((x) => ['submitted', 'under-review'].includes(x.status)).map((x) => ({ ...x, kind: 'lead' }))
+    .concat(waiting.filter((x) => !leadsOf(x.dept).length).map((x) => ({ ...x, kind: 'sub' }))).sort((a, b) => (b.waitingDays || 0) - (a.waitingDays || 0));
+  queue.innerHTML = '<tr><th>Item</th><th>From</th><th class="num">Waiting</th><th>Status</th></tr>' +
+    (mq.map((x) => x.kind === 'lead'
+      ? `<tr data-lead="${x.number}"><td><span class="id">${esc(x.id)}</span> <span class="flag" style="background:var(--accent-soft)">team summary</span><br><span class="tlink">${esc(x.title.replace(/ — .*$/, ''))}</span></td><td>${esc(x.lead)}<div class="meta">${esc(deptName(x.dept))} · ${x.forwarded.length} forwarded</div></td><td class="num">${x.waitingDays}d</td><td>${pill(x.status)}</td></tr>`
+      : `<tr data-open="${x.number}"><td><span class="id">${esc(x.id)}</span><br><span class="tlink">${esc(x.title.replace(/ — .*$/, ''))}</span></td><td>${esc(x.researcher)}<div class="meta">${esc(deptName(x.dept))} · no team lead</div></td><td class="num">${x.waitingDays}d</td><td>${pill(x.status)}${flags(x.flags)}</td></tr>`).join('') ||
+      '<tr><td colspan="4" class="empty">Nothing waiting for management 🎉</td></tr>');
+  const wl = subs.filter((x) => x.status === 'with-lead').sort((a, b) => b.waitingDays - a.waitingDays);
+  leadQueue.innerHTML = '<tr><th>Submission</th><th>Researcher</th><th>Lead</th><th class="num">Waiting</th></tr>' +
+    (wl.map((x) => `<tr data-open="${x.number}"><td><span class="id">${esc(x.id)}</span><br><span class="tlink">${esc(x.title.replace(/ — .*$/, ''))}</span></td><td>${esc(x.researcher)}<div class="meta">${esc(deptName(x.dept))}</div></td><td>${esc(leadsOf(x.dept).join(', ') || '—')}</td><td class="num">${x.waitingDays}d</td></tr>`).join('') ||
+      `<tr><td colspan="4" class="empty">${D.departments.some((d) => (d.leads || []).length) ? 'Nothing waiting for team leads.' : 'No team leads set yet — add role “lead” in config/team.csv.'}</td></tr>`);
+
+  kanban.innerHTML = DEV_COLS.map((c) => {
+    const items = devs.filter((d) => d.status === c);
+    return `<div class="col"><h3><span class="pill" style="--c:${STATUS_COLOR[c]}">${esc(D.statusText[c])}</span><span>${items.length}</span></h3>${items.map((d) => `<div class="dev"><span class="id">${esc(d.id)}</span><br>${link(d, d.title)}<div class="meta">${esc(deptName(d.dept))}${d.owner ? ' · ' + esc(d.owner) : ''}${d.target ? ' · ' + fmt(d.target) : ''}</div></div>`).join('')}</div>`;
+  }).join('');
+
+  depts.innerHTML = '<tr><th>Department</th><th class="num">Topics</th><th class="num">Submissions</th><th class="num">Contributors</th><th class="num">Awaiting</th><th class="num">Approved</th><th class="num">Dev active / done</th></tr>' +
+    D.departments.filter((d) => !fDept.value || d.code === fDept.value).map((d) => `<tr><td>${esc(d.name)}</td><td class="num">${d.topics}${d.planned ? ` <span class="meta" data-tip="${d.planned} planned topics in the backlog">+${d.planned}</span>` : ''}</td><td class="num">${d.submissions}</td><td class="num">${d.contributors}${d.members ? ' / ' + d.members : ''}</td><td class="num">${d.awaiting}</td><td class="num">${d.approved}</td><td class="num">${d.development} / ${d.completed}</td></tr>`).join('');
+
+  ideasEl.innerHTML = '<tr><th>Idea</th><th>By</th><th class="num">👍</th><th>Status</th></tr>' +
+    (ideas.filter((i) => i.state === 'open').sort((a, b) => b.votes - a.votes).map((i) => `<tr><td>${link(i, i.title)}<div class="meta">${esc(deptName(i.dept))}</div></td><td>${esc(i.name)}</td><td class="num">${i.votes}</td><td>${pill(i.status)}</td></tr>`).join('') ||
+      '<tr><td colspan="4" class="empty">No open ideas.</td></tr>');
+
+  let all = subs;
+  if (subFilter === 'needs-attachment') all = subs.filter((s) => s.flags.includes('needs-attachment'));
+  if (subFilter === 'forwarded') all = subs.filter((s) => s.status === 'forwarded');
+  if (subFilter === 'decided') all = subs.filter((s) => ['approved', 'combined', 'keep-for-future', 'no-action'].includes(s.status));
+  subsCount.textContent = `${all.length} shown · click a row to read it`;
+  subsEl.innerHTML = '<tr><th>ID</th><th>Topic</th><th>Researcher</th><th>Dept</th><th>Month</th><th class="num">Score</th><th>Status</th><th>Flags</th></tr>' +
+    (all.sort((a, b) => b.number - a.number).map((s) => `<tr data-open="${s.number}"><td class="id">${esc(s.id)}</td><td><span class="tlink">${esc(s.title.replace(/ — .*$/, ''))}</span>${s.stage === 'checkpoint' ? ' <span class="flag">checkpoint</span>' : ''}</td><td>${esc(s.researcher)}</td><td>${esc(deptName(s.dept))}</td><td style="white-space:nowrap">${shortMonth(s.month)}</td><td class="num">${s.score != null ? s.score.toFixed(1) : '—'}</td><td>${pill(s.status)}</td><td>${flags(s.flags)}</td></tr>`).join('') ||
+      '<tr><td colspan="8" class="empty">No submissions match.</td></tr>');
+}
+
+const topicsEl = document.getElementById('topics'), ideasEl = document.getElementById('ideas'), subsEl = document.getElementById('subs');
+['fDept', 'fCycle', 'fText'].forEach((id) => document.getElementById(id).addEventListener('input', render));
+subTabs.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  subFilter = b.dataset.f;
+  subTabs.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+  render();
+});
+document.addEventListener('mousemove', (e) => {
+  const t = e.target.closest('[data-tip]');
+  tip.style.opacity = t ? 1 : 0;
+  if (t) { tip.textContent = t.dataset.tip; tip.style.left = Math.min(e.clientX + 12, innerWidth - 290) + 'px'; tip.style.top = (e.clientY + 14) + 'px'; }
+});
+
+// ================= Pop-up forms =================
+const FORMS = {
+  submission: {
+    title: 'Submit research', sub: 'One submission per person per topic. You can update it later.',
+    template: '1-research-submission.yml', attachRequired: true,
+    fields: [
+      { id: 'research_id', label: 'Research topic', type: 'topic', req: true },
+      { row: [
+        { id: 'researcher', label: 'Your name', type: 'person', req: true },
+        { id: 'stage', label: 'Submission stage', type: 'select', options: ['Final', 'Day-15 checkpoint'], hint: 'Checkpoint = progress & blockers' } ] },
+      { id: 'insights', label: 'Top 3-5 insights', type: 'area', rows: 5, req: true, hint: 'Short numbered points — what did you learn that matters for us?', ph: '1.\n2.\n3.' },
+      { id: 'opportunities', label: 'Major opportunities', type: 'area', req: true, hint: 'Where could this save time, improve quality or win/keep clients?' },
+      { id: 'risks', label: 'Major risks', type: 'area', req: true, hint: 'Costs, limitations, privacy/security, adoption risks.' },
+      { id: 'recommendation', label: 'Recommended direction', type: 'area', req: true, hint: 'Be specific — pilot size, tool, owner, timeline.' },
+      { id: 'attachments', label: 'Research document / PPT', type: 'attach', req: true, hint: 'PPT, PDF, DOCX, XLSX up to 25 MB each — or paste a shared Drive/Docs link.' },
+      { id: 'sources', label: 'Sources & references', type: 'area', rows: 2, hint: 'Links to where the information came from.' },
+      { id: 'blockers', label: 'Blockers / help needed', type: 'area', rows: 2 },
+      { id: 'c1', label: 'I researched this topic independently and the content is my own summary.', type: 'check', req: true },
+      { id: 'c2', label: 'My attachment/link opens for anyone in the company.', type: 'check', req: true },
+    ],
+  },
+  idea: {
+    title: 'Suggest an idea', sub: 'Ideas get 👍 votes from the team; management can turn them into research topics.',
+    template: '3-idea.yml',
+    fields: [
+      { row: [
+        { id: 'department', label: 'Department', type: 'dept', req: true },
+        { id: 'name', label: 'Your name', type: 'person', req: true } ] },
+      { id: 'idea', label: 'Suggested research / improvement', type: 'text', req: true, ph: 'e.g. Automated monthly SEO report' },
+      { id: 'why', label: 'Why it matters', type: 'area', req: true },
+      { id: 'benefit', label: 'Expected benefit', type: 'area', rows: 2 },
+      { id: 'output', label: 'Suggested output', type: 'text', ph: 'e.g. SOP, dashboard, checklist, tool' },
+      { id: 'attachments', label: 'Attachments', type: 'attach', hint: 'Optional — examples, screenshots, briefs.' },
+    ],
+  },
+};
+let current = null, files = [];
+const store = { get: (k) => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch { return null; } },
+  set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }, del: (k) => { try { localStorage.removeItem(k); } catch {} } };
+const bytes = (n) => n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB';
+const selectableTopics = () => D.topics.filter((t) => t.status === 'open');
+
+function fieldHtml(f) {
+  if (f.row) return `<div class="two">${f.row.map(fieldHtml).join('')}</div>`;
+  const star = f.req ? ' <i>*</i>' : '';
+  const hint = f.hint ? `<small>${esc(f.hint)}</small>` : '';
+  if (f.type === 'check') return `<label class="chk"><input type="checkbox" name="${f.id}" data-req="${!!f.req}"> <span>${esc(f.label)}${star}</span></label>`;
+  let ctl = '';
+  if (f.type === 'area') ctl = `<textarea name="${f.id}" rows="${f.rows || 3}" placeholder="${esc(f.ph || '')}"></textarea>`;
+  if (f.type === 'text') ctl = `<input name="${f.id}" placeholder="${esc(f.ph || '')}">`;
+  if (f.type === 'person') ctl = `<input name="${f.id}" list="people" autocomplete="name">`;
+  if (f.type === 'select') ctl = `<select name="${f.id}">${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
+  if (f.type === 'date') ctl = `<input type="date" name="${f.id}">`;
+  if (f.type === 'monthsel') { const ms = []; const [y0, m0] = D.currentMonth.split('-').map(Number); for (let i = 0; i < 4; i++) { const d = new Date(Date.UTC(y0, m0 - 1 + i, 1)); ms.push(d.toISOString().slice(0, 7)); } ctl = `<select name="${f.id}">${ms.map((m) => `<option value="${m}">${monthName(m)}</option>`).join('')}</select>`; }
+  if (f.type === 'dept') ctl = `<select name="${f.id}"><option value="">Choose…</option>${D.departments.map((d) => `<option>${esc(d.name)}</option>`).join('')}</select>`;
+  if (f.type === 'leadtopic') {
+    const ts = D.topics.filter((t) => t.assigned && ['open', 'under-review'].includes(t.status) && leadsOf(t.dept).length);
+    ctl = `<select name="${f.id}"><option value="">Choose topic…</option>${ts.map((t) => `<option value="${esc(t.id)}">${esc(t.id)} — ${esc(t.title)}</option>`).join('')}</select>`;
+  }
+  if (f.type === 'topic') {
+    const ts = selectableTopics();
+    if (!ts.length) return `<div class="note">No research topics are open right now — ${monthName(D.currentMonth)} topics haven’t been assigned yet. You’ll be notified when your department’s topic opens.</div><input type="hidden" name="${f.id}">`;
+    ctl = `<select name="${f.id}"><option value="">Choose your topic…</option>${ts.map((t) => `<option value="${esc(t.id)}">${esc(t.id)} — ${esc(t.title)}</option>`).join('')}</select><div class="topicinfo" id="topicInfo"></div>`;
+  }
+  if (f.type === 'attach') ctl = `<div class="drop" tabindex="0" role="button" id="drop">📎 <b>Drag & drop files here</b> or click to browse<input type="file" id="fileIn" multiple hidden accept=".pdf,.ppt,.pptx,.doc,.docx,.xls,.xlsx,.csv,.zip,.png,.jpg,.jpeg,.gif,.txt,.md"></div>
+    <ul class="files" id="fileList"></ul><textarea name="${f.id}" rows="2" placeholder="…or paste links (Google Drive / Docs / Slides)"></textarea>`;
+  return `<label class="fld" data-f="${f.id}"><span>${esc(f.label)}${star}</span>${hint}${ctl}</label>`;
+}
+const flat = (spec) => spec.fields.flatMap((f) => f.row || [f]);
+
+function openForm(kind, preset = {}) {
+  current = kind; files = []; delete dlg.dataset.suggestion;
+  const spec = FORMS[kind];
+  dlg.innerHTML = `<form id="theForm" novalidate>
+    <div class="mh"><div><h2 id="dlgTitle">${spec.title}</h2><p>${spec.sub}</p></div><button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <div class="mb">${spec.fields.map(fieldHtml).join('')}</div>
+    <div class="mf"><span class="err" id="formErr"></span><button type="button" class="btn" data-close>Cancel</button><button class="btn primary">Continue</button></div></form>`;
+  const form = dlg.querySelector('form');
+  const draft = store.get('rnd-draft-' + kind) || {};
+  for (const f of flat(spec)) {
+    const el = form.elements[f.id]; if (!el) continue;
+    const v = preset[f.id] ?? draft[f.id];
+    if (v != null) { if (el.type === 'checkbox') el.checked = !!v; else el.value = v; }
+  }
+  form.addEventListener('input', () => { saveDraft(form); topicInfo(form); peopleFor(form); });
+  form.addEventListener('submit', (e) => { e.preventDefault(); review(form); });
+  wireDrop();
+  topicInfo(form); peopleFor(form);
+  dlg.showModal();
+  const first = form.querySelector(preset.research_id ? '[name=researcher]' : 'select, input, textarea');
+  if (first) first.focus();
+}
+function saveDraft(form) {
+  const o = {}; for (const f of flat(FORMS[current])) { const el = form.elements[f.id]; if (el) o[f.id] = el.type === 'checkbox' ? el.checked : el.value; }
+  store.set('rnd-draft-' + current, o);
+}
+function topicInfo(form) {
+  const box = form.querySelector('#topicInfo'); if (!box) return;
+  const t = D.topics.find((x) => x.id === form.elements.research_id.value);
+  box.innerHTML = t ? `<b>${esc(deptName(t.dept))}</b> · due ${fmt(t.due)} · ${t.submissions} submitted so far${t.objective ? `<br>${esc(t.objective)}` : ''}` : '';
+}
+function peopleFor(form) {
+  const code = (current === 'submission' || current === 'leadSummary') ? (D.topics.find((x) => x.id === form.elements.research_id.value) || {}).dept
+    : (D.departments.find((d) => d.name === form.elements.department.value) || {}).code;
+  const list = code ? (D.departments.find((d) => d.code === code) || {}).people || [] : D.departments.flatMap((d) => d.people || []);
+  people.innerHTML = list.map((n) => `<option value="${esc(n)}">`).join('');
+}
+function wireDrop() {
+  const drop = document.getElementById('drop'), inp = document.getElementById('fileIn');
+  if (!drop) return;
+  const add = (list) => {
+    for (const f of list) {
+      if (f.size > 25 * 1048576) { formErr.textContent = `${f.name} is over 25 MB — share it as a Drive link instead.`; continue; }
+      if (!files.some((x) => x.name === f.name && x.size === f.size)) files.push(f);
+    }
+    drawFiles();
+  };
+  drop.addEventListener('click', () => inp.click());
+  drop.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); inp.click(); } });
+  inp.addEventListener('change', () => { add(inp.files); inp.value = ''; });
+  drop.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('over'); });
+  drop.addEventListener('dragleave', () => drop.classList.remove('over'));
+  drop.addEventListener('drop', (e) => { e.preventDefault(); drop.classList.remove('over'); add(e.dataTransfer.files); });
+}
+function drawFiles() {
+  fileList.innerHTML = files.map((f, i) => `<li><span>📄 ${esc(f.name)} <span class="meta">${bytes(f.size)}</span></span><button type="button" data-rm="${i}" aria-label="Remove ${esc(f.name)}">×</button></li>`).join('');
+}
+function review(form) {
+  const spec = FORMS[current];
+  let bad = null;
+  form.querySelectorAll('.bad').forEach((x) => x.classList.remove('bad'));
+  for (const f of flat(spec)) {
+    if (!f.req) continue;
+    if (f.type === 'attach' && current === 'submission' && form.elements.stage.value !== 'Final') continue;
+    const el = form.elements[f.id];
+    const ok = f.type === 'check' ? el.checked : f.type === 'attach' ? (el.value.trim() || files.length) : el.value.trim();
+    if (!ok) { const box = el.closest('.fld') || el.closest('.chk'); box.classList.add('bad'); bad = bad || [box, f]; }
+  }
+  if (!bad && spec.validate) {
+    const vv = {}; for (const f of flat(spec)) { const el = form.elements[f.id]; if (el && f.type !== 'check') vv[f.id] = el.value.trim(); }
+    const r = spec.validate(vv);
+    if (r) { const box = form.elements[r[0]].closest('.fld'); box.classList.add('bad'); bad = [box, { label: r[1] }]; formErr.textContent = r[1]; box.scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
+  }
+  if (bad) { formErr.textContent = `Please fill “${bad[1].label.replace(/\.$/, '')}”.`; bad[0].scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
+  formErr.textContent = '';
+  showDone(form);
+}
+function answers(form) {
+  const spec = FORMS[current], v = {};
+  for (const f of flat(spec)) { const el = form.elements[f.id]; if (el && f.type !== 'check') v[f.id] = el.value.trim(); }
+  if (files.length) v.attachments = [v.attachments, `Attaching: ${files.map((f) => f.name).join(', ')}`].filter(Boolean).join('\n');
+  return v;
+}
+function showDone(form) {
+  const spec = FORMS[current], v = answers(form);
+  const t = D.topics.find((x) => x.id === v.research_id);
+  if (current === 'topic' && v.month) v.month = monthName(v.month);
+  if (current === 'team') { v.department = [v.department, v.also].filter(Boolean).filter((x, i, a) => a.indexOf(x) === i).join('; '); delete v.also; if (v.action === 'Remove person') { v.department = ''; v.email = ''; v.github = ''; v.role = ''; } }
+  const title = current === 'team' ? `Team: ${v.action} ${v.name}` : current === 'submission' ? `Submission: ${v.research_id} — ${t ? t.title : ''}` : current === 'leadSummary' ? `Team summary: ${v.research_id} — ${t ? t.title : ''}` : current === 'topic' ? `Topic: ${v.topic}` : `Idea: ${v.idea}`;
+  let sugg = null; try { sugg = current === 'topic' && dlg.dataset.suggestion ? JSON.parse(dlg.dataset.suggestion) : null; } catch {}
+  if (sugg && sugg.title !== v.topic) sugg = null;
+  const base = `https://github.com/${D.repo}/issues/new?template=${spec.template}&title=${encodeURIComponent(title)}`;
+  let url = base + Object.entries(v).filter(([, x]) => x).map(([k, x]) => `&${k}=${encodeURIComponent(x)}`).join('');
+  const long = url.length > 7000;
+  if (long) url = base + (v.research_id ? `&research_id=${encodeURIComponent(v.research_id)}` : '') + `&${current === 'submission' ? 'researcher' : 'name'}=${encodeURIComponent(v.researcher || v.name || '')}`;
+  const md = flat(spec).filter((f) => f.type !== 'check').map((f) => `### ${f.label}\n\n${v[f.id] || '_No response_'}`).join('\n\n');
+  const preview = D.repo === 'OWNER/REPO';
+  dlg.innerHTML = `<div class="done">
+    <div class="mh"><div><h2 id="dlgTitle">Almost done — ${current === 'topic' || current === 'team' ? 'confirm it on GitHub' : 'attach & send on GitHub'}</h2><p>Your answers are filled in. GitHub stores the files and notifies the reviewers.</p></div><button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <div class="mb">
+      <ol class="steps">
+        <li>Click <b>Open on GitHub</b> — the form opens with everything you typed${long ? ' <b>except the long answers</b> (they’re too long for a link): click <b>Copy answers</b> first and paste them in' : ''}.</li>
+        ${files.length ? `<li>Drag ${files.length === 1 ? 'this file' : `these ${files.length} files`} into <b>${current === 'submission' ? 'Research document / PPT' : current === 'topic' ? 'Reference material' : current === 'leadSummary' ? 'Team summary document / PPT' : 'Attachments'}</b>:<ul class="files">${files.map((f) => `<li><span>📄 ${esc(f.name)} <span class="meta">${bytes(f.size)}</span></span></li>`).join('')}</ul></li>` : ''}
+        <li>Press <b>Create</b>. ${current === 'team' ? (v.action === 'Remove person' ? 'The person is removed from the team list within a minute and stops getting emails. Their past research stays.' : 'The team list updates within a minute and the issue closes itself. Check <b>Change</b> and <b>Role</b> are set as you wanted.') : current === 'leadSummary' ? 'Management is emailed and decides: approve or disapprove. Listed submissions are marked as forwarded.' : current === 'topic' ? 'The topic gets its ID, opens on the start date and the department is notified with a submit link.' : `You’ll get an ID${current === 'submission' ? ' like <code>RES-SEO-005-S03</code>' : ''} and a confirmation comment within a minute.`}</li>
+        ${sugg ? `<li class="meta">Shortcut: this suggestion already exists as <a href="${esc(sugg.url)}" target="_blank" rel="noopener">${esc(sugg.id)}</a> — you can instead comment <code>/open</code> on it.</li>` : ''}
+      </ol>
+      ${preview ? '<div class="note">Preview mode: the GitHub repo isn’t connected yet, so the link won’t open. Once the repo is set up this button opens your pre-filled form.</div>' : ''}
+    </div>
+    <div class="mf"><span class="err" id="formErr"></span><button type="button" class="btn" id="backBtn">Back to edit</button><button type="button" class="btn" id="copyBtn">Copy answers</button><a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener" id="ghBtn">Open on GitHub ↗</a></div></div>`;
+  backBtn.onclick = () => { const kind = current; const keepFiles = files; openForm(kind); files = keepFiles; drawFiles(); };
+  copyBtn.onclick = () => navigator.clipboard.writeText(md).then(() => { copyBtn.textContent = 'Copied ✓'; }, () => { formErr.textContent = 'Copy blocked — select the text in the form instead.'; });
+  ghBtn.onclick = () => { store.del('rnd-draft-' + current); };
+}
+document.addEventListener('click', (e) => {
+  const s = e.target.closest('[data-submit]'); if (s) { openForm('submission', s.dataset.submit ? { research_id: s.dataset.submit } : {}); return; }
+  if (e.target.closest('[data-idea]')) { const d = fDept.value ? deptName(fDept.value) : undefined; openForm('idea', d ? { department: d } : {}); return; }
+  if (e.target.closest('[data-close]')) { dlg.close(); return; }
+  const rm = e.target.closest('[data-rm]'); if (rm) { files.splice(+rm.dataset.rm, 1); drawFiles(); }
+});
+dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+// ================= Months & assigning topics =================
+const monthName = (ym) => ym ? new Date(ym + '-01T00:00:00Z').toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : '—';
+const shortMonth = (ym) => ym ? new Date(ym + '-01T00:00:00Z').toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }) : '—';
+const monthEnd = (ym) => { const [y, m] = ym.split('-').map(Number); return new Date(Date.UTC(y, m, 0)).toISOString().slice(0, 10); };
+const activeDepts = () => D.departments.filter((d) => d.members > 0);
+const monthAssigned = () => D.topics.filter((t) => t.month === D.currentMonth && t.assigned);
+const suggestionFor = (code) => {
+  const s = D.topics.filter((t) => t.dept === code && !t.assigned);
+  return s.find((t) => t.month === D.currentMonth) || s.sort((a, b) => (a.month || '').localeCompare(b.month || ''))[0];
+};
+FORMS.topic = {
+  title: 'Assign a research topic', sub: 'Management only. Everyone in the department researches this topic independently this month.',
+  template: '2-research-topic.yml',
+  fields: [
+    { row: [
+      { id: 'department', label: 'Department', type: 'dept', req: true },
+      { id: 'month', label: 'Month', type: 'monthsel', req: true } ] },
+    { id: 'topic', label: 'Research topic', type: 'text', req: true, hint: 'Pre-filled from the topic library — edit freely.' },
+    { id: 'objective', label: 'Research objective', type: 'area', req: true, hint: 'What problem should this research help us solve?' },
+    { id: 'questions', label: 'Key questions to answer', type: 'area', rows: 3, ph: '- Which tools…?\n- What would it cost…?' },
+    { id: 'expected_output', label: 'Expected output', type: 'text', ph: 'e.g. 10-slide PPT with a tool comparison and pilot plan' },
+    { row: [
+      { id: 'start', label: 'Start date', type: 'date', hint: 'Default: 1st of the month (or today)' },
+      { id: 'due', label: 'Due date', type: 'date', hint: 'Default: last day of the month' } ] },
+    { id: 'references', label: 'Reference material', type: 'attach', hint: 'Optional — briefs, examples or links.' },
+  ],
+};
+function assignTopic(code) {
+  const d = D.departments.find((x) => x.code === code);
+  const sug = suggestionFor(code);
+  const cm = D.currentMonth, start = `${cm}-01` > D.today ? `${cm}-01` : D.today;
+  store.del('rnd-draft-topic');
+  openForm('topic', { department: d ? d.name : '', month: cm, topic: sug ? sug.title : '', objective: sug ? (sug.objective || '') : '', start, due: monthEnd(cm) });
+  if (sug) dlg.dataset.suggestion = JSON.stringify({ id: sug.id, url: sug.url, title: sug.title });
+}
+document.addEventListener('click', (e) => { const a = e.target.closest('[data-assign]'); if (a) assignTopic(a.dataset.assign); });
+
+// ================= Submission detail =================
+const linkify = (t) => esc(t).replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+const ans = (label, v) => `<div><h3>${label}</h3>${v && v.trim() ? `<div class="txt">${linkify(v.trim())}</div>` : '<div class="empty-ans">Not answered</div>'}</div>`;
+const stars = (n) => '★'.repeat(n) + '☆'.repeat(5 - n);
+const DECISION = { forward: 'Forwarded by team lead', notuseful: 'Not forwarded by team lead', disapprove: 'Disapproved', approve: 'Approved', combine: 'Combined', hold: 'Kept for future', reject: 'No action', revise: 'Revision required', score: 'Scored', note: 'Note', decide: 'Decision' };
+function openSub(n) {
+  const s = D.submissions.find((x) => x.number === n); if (!s) return;
+  const a = s.answers || {};
+  const t = D.topics.find((x) => x.id === s.researchId);
+  const links = (a.attachments || '').match(/https?:\/\/[^\s)]+/g) || [];
+  const attNote = (a.attachments || '').replace(/https?:\/\/[^\s)]+/g, '').trim();
+  const reviews = (s.reviewList || []).map((r) => `<div class="rev"><div><b>${esc(DECISION[r.decision] || r.decision)}</b> <span class="meta">by ${esc(r.by === 'sheet' ? 'reviewer (old sheet)' : r.by)}${r.at ? ' · ' + fmt(r.at.slice(0, 10)) : ''}</span></div>
+      ${Array.isArray(r.scores) ? `<div>${D.rubric.map((c, i) => `<span style="display:inline-block;min-width:48%">${esc(c.label)} <span class="stars">${stars(r.scores[i])}</span></span>`).join('')}<div class="meta">Total ${r.scores.reduce((x, y) => x + y, 0)}/25</div></div>` : ''}
+      ${r.notes ? `<div class="txt" style="font-size:13px">${linkify(r.notes)}</div>` : ''}</div>`).join('');
+  dlg.innerHTML = `<div class="done detail">
+    <div class="mh"><div><div class="id">${esc(s.id)}</div><h2 id="dlgTitle">${esc(t ? t.title : s.title)}</h2>
+      <div class="facts" style="margin-top:6px"><span><b>${esc(s.researcher)}</b></span><span>${esc(deptName(s.dept))}</span><span>${monthName(s.month)}</span>${leadsOf(s.dept).length ? `<span>Lead: ${esc(leadsOf(s.dept).join(', '))}</span>` : ''}<span>${s.stage === 'checkpoint' ? 'Day-15 checkpoint' : 'Final'}</span><span>${pill(s.status)}</span>${s.score != null ? `<span>Score <b>${s.score.toFixed(1)}</b>/5</span>` : ''}</div>
+      ${flags(s.flags) ? `<div style="margin-top:6px">${flags(s.flags)}</div>` : ''}</div>
+      <button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <div class="mb">
+      ${ans('Top 3-5 insights', a.insights)}
+      ${ans('Major opportunities', a.opportunities)}
+      ${ans('Major risks', a.risks)}
+      ${ans('Recommended direction', s.recommendation)}
+      <div><h3>Research document / PPT</h3>${links.length ? `<div class="attach-list">${links.map((u, i) => `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">📎 ${/docs\.google\.com\/presentation/.test(u) ? 'Slides' : /docs\.google\.com\/document/.test(u) ? 'Google Doc' : /drive\.google/.test(u) ? 'Drive file' : /user-attachments|githubusercontent/.test(u) ? 'Attached file' : 'Open link'}${links.length > 1 ? ' ' + (i + 1) : ''} ↗</a>`).join('')}</div>` : ''}${attNote ? `<div class="txt" style="font-size:13px;margin-top:6px">${esc(attNote)}</div>` : ''}${!links.length && !attNote ? '<div class="empty-ans">No attachment</div>' : ''}</div>
+      ${a.sources ? ans('Sources & references', a.sources) : ''}
+      ${a.blockers ? ans('Blockers / help needed', a.blockers) : ''}
+      <div><h3>Reviews</h3>${reviews || '<div class="empty-ans">Not reviewed yet</div>'}</div>
+    </div>
+    <div class="mf"><span class="meta" style="margin-right:auto">${leadsOf(s.dept).length ? 'Team lead: comment /forward, /revise or /notuseful on GitHub' : 'No team lead — management reviews this directly'}</span><a class="btn primary" href="${esc(s.url)}" target="_blank" rel="noopener">Open on GitHub ↗</a></div></div>`;
+  if (!dlg.open) dlg.showModal();
+  dlg.querySelector('.mb').scrollTop = 0;
+}
+document.addEventListener('click', (e) => {
+  if (e.target.closest('a')) return;
+  const r = e.target.closest('tr[data-open]'); if (r) { openSub(+r.dataset.open); return; }
+  const tb = e.target.closest('[data-topic]');
+  if (tb) { fText.value = tb.dataset.topic; subFilter = ''; subTabs.querySelectorAll('button').forEach((x, i) => x.setAttribute('aria-pressed', i === 0)); render(); subsHead.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+});
+
+// ================= Team leads: pack, summary, detail =================
+const leadsOf = (code) => (D.departments.find((d) => d.code === code) || {}).leads || [];
+const firstLines = (t, n) => (t || '').split('\n').map((x) => x.trim()).filter(Boolean).slice(0, n).join('\n');
+FORMS.leadSummary = {
+  title: 'Write team summary for management', sub: 'Team leads only. Drafted from the research you forwarded — edit it into one clear recommendation.',
+  template: '4-team-lead-summary.yml',
+  fields: [
+    { row: [
+      { id: 'research_id', label: 'Topic', type: 'leadtopic', req: true },
+      { id: 'lead', label: 'Team lead', type: 'person', req: true } ] },
+    { id: 'forwarded', label: 'Member research forwarded', type: 'text', hint: 'Issue numbers, e.g. #41 #44 — listing one here forwards it.' },
+    { id: 'findings', label: 'Key findings across the team', type: 'area', rows: 8, req: true, hint: 'The best insights combined — not a copy of every submission.' },
+    { id: 'recommendation', label: 'Team recommendation to management', type: 'area', rows: 5, req: true, hint: 'Tool, pilot scope, owner, timeline, how we’ll measure it.' },
+    { id: 'risks', label: 'Risks, costs & effort', type: 'area', rows: 3 },
+    { id: 'support', label: 'Decision / support needed from management', type: 'area', rows: 2 },
+    { id: 'attachments', label: 'Team summary document / PPT', type: 'attach', hint: 'Optional — a combined deck or link.' },
+  ],
+};
+function openPack(rid) {
+  const t = D.topics.find((x) => x.id === rid); if (!t) return;
+  const items = D.submissions.filter((x) => x.researchId === rid);
+  const ls = (D.leadSummaries || []).find((x) => x.researchId === rid);
+  const dept = D.departments.find((d) => d.code === t.dept) || {};
+  const missing = (dept.team || []).filter((p) => !p.lead && !items.some((i) => i.researcher.toLowerCase().split(' ')[0] === p.name.toLowerCase().split(' ')[0]));
+  const card = (i) => { const a = i.answers || {}; const link = ((a.attachments || '').match(/https?:\/\/[^\s)]+/) || [''])[0];
+    return `<div class="rev"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>${esc(i.researcher)}</b><span>${pill(i.status)}</span></div>
+      <div><h3>Top insights</h3><div class="txt" style="font-size:14px">${linkify(firstLines(a.insights, 6) || '—')}</div></div>
+      <div><h3>Recommended direction</h3><div class="txt" style="font-size:14px">${linkify(i.recommendation || '—')}</div></div>
+      <div class="people"><button class="btn sm" data-open="${i.number}">Read full submission</button>${link ? `<a class="btn sm" href="${esc(link)}" target="_blank" rel="noopener">📎 Attachment ↗</a>` : '<span class="flag warn">no attachment</span>'}</div></div>`; };
+  const packText = `${t.id} — ${t.title}\n${dept.name} · lead: ${(dept.leads || []).join(', ')}\n\n` + items.map((i) => `■ ${i.researcher} (${i.id}, ${D.statusText[i.status] || i.status})\nInsights:\n${(i.answers || {}).insights || '—'}\nRecommendation:\n${i.recommendation || '—'}\n`).join('\n');
+  dlg.innerHTML = `<div class="done detail">
+    <div class="mh"><div><div class="id">${esc(t.id)} · team pack</div><h2 id="dlgTitle">${esc(t.title)}</h2>
+      <div class="facts" style="margin-top:6px"><span><b>${esc(dept.name)}</b></span><span>Lead: <b>${esc((dept.leads || []).join(', ') || 'not set')}</b></span><span>${items.length} submitted</span><span>${items.filter((i) => i.status === 'with-lead').length} to review</span><span>${items.filter((i) => i.status === 'forwarded').length} forwarded</span><span>Summary due ${fmt(t.leadDue)}</span></div>
+      ${missing.length ? `<div class="meta" style="margin-top:6px">Not submitted: ${esc(missing.map((m) => m.name).join(', '))}</div>` : ''}</div>
+      <button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <div class="mb">${items.map(card).join('') || '<div class="empty-ans">No submissions yet.</div>'}
+      <div class="note">On GitHub, comment <b>/forward</b> on each useful submission (or <b>/notuseful &lt;reason&gt;</b>), then write one team summary. Only the summary and forwarded research reach management.</div></div>
+    <div class="mf"><span class="err" id="formErr"></span><button type="button" class="btn" id="copyPack">Copy pack as text</button>${ls ? `<button type="button" class="btn primary" data-lead="${ls.number}">Open team summary</button>` : (dept.leads || []).length ? `<button type="button" class="btn primary" data-write="${esc(t.id)}">Write team summary</button>` : ''}</div></div>`;
+  copyPack.onclick = () => navigator.clipboard.writeText(packText).then(() => { copyPack.textContent = 'Copied ✓'; }, () => { formErr.textContent = 'Copy blocked by the browser.'; });
+  if (!dlg.open) dlg.showModal();
+}
+function writeSummary(rid) {
+  const t = D.topics.find((x) => x.id === rid);
+  const items = D.submissions.filter((x) => x.researchId === rid);
+  const fwd = items.filter((x) => x.status === 'forwarded');
+  const use = fwd.length ? fwd : items.filter((x) => x.status === 'with-lead');
+  store.del('rnd-draft-leadSummary');
+  openForm('leadSummary', {
+    research_id: rid, lead: leadsOf(t.dept)[0] || '',
+    forwarded: fwd.map((x) => '#' + x.number).join(' '),
+    findings: use.map((x) => `${x.researcher}:\n${firstLines((x.answers || {}).insights, 4)}`).join('\n\n') + (use.length ? '\n\n— Draft from your team’s research. Combine into the 3-5 points that matter most. —' : ''),
+    recommendation: use.map((x) => `• ${x.researcher}: ${firstLines(x.recommendation, 2)}`).join('\n'),
+  });
+}
+function openLead(n) {
+  const x = (D.leadSummaries || []).find((y) => y.number === n); if (!x) return;
+  const a = x.answers || {};
+  const fw = x.forwarded.map((k) => D.submissions.find((s) => s.number === k)).filter(Boolean);
+  const reviews = (x.reviewList || []).map((r) => `<div class="rev"><div><b>${esc(DECISION[r.decision] || r.decision)}</b> <span class="meta">by ${esc(r.by)}${r.at ? ' · ' + fmt(r.at.slice(0, 10)) : ''}</span></div>${Array.isArray(r.scores) ? `<div>${D.rubric.map((c, i) => `<span style="display:inline-block;min-width:48%">${esc(c.label)} <span class="stars">${stars(r.scores[i])}</span></span>`).join('')}</div>` : ''}${r.notes ? `<div class="txt" style="font-size:13px">${linkify(r.notes)}</div>` : ''}</div>`).join('');
+  const links = (a.attachments || '').match(/https?:\/\/[^\s)]+/g) || [];
+  dlg.innerHTML = `<div class="done detail">
+    <div class="mh"><div><div class="id">${esc(x.id)} · team summary</div><h2 id="dlgTitle">${esc(x.title.replace(/ — .*$/, ''))}</h2>
+      <div class="facts" style="margin-top:6px"><span>Lead <b>${esc(x.lead)}</b></span><span>${esc(deptName(x.dept))}</span><span>${monthName(x.month)}</span><span>${pill(x.status)}</span>${x.score != null ? `<span>Score <b>${x.score.toFixed(1)}</b>/5</span>` : ''}</div></div>
+      <button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <div class="mb">
+      ${ans('Key findings across the team', a.findings)}
+      ${ans('Team recommendation', a.recommendation)}
+      ${a.risks ? ans('Risks, costs & effort', a.risks) : ''}
+      ${a.support ? ans('Decision / support needed', a.support) : ''}
+      ${links.length ? `<div><h3>Team summary document</h3><div class="attach-list">${links.map((u) => `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">📎 Open ↗</a>`).join('')}</div></div>` : ''}
+      <div><h3>Forwarded member research (${fw.length})</h3>${fw.length ? `<div class="people">${fw.map((s) => `<button class="btn sm" data-open="${s.number}">${esc(s.researcher)} · ${esc(s.id.slice(-3))}</button>`).join('')}</div>` : '<div class="empty-ans">None listed</div>'}</div>
+      <div><h3>Management decision</h3>${reviews || '<div class="empty-ans">Not decided yet</div>'}</div>
+    </div>
+    <div class="mf"><span class="meta" style="margin-right:auto">Management: comment <b>/approve</b> or <b>/disapprove</b> (with notes) on GitHub</span><a class="btn primary" href="${esc(x.url)}" target="_blank" rel="noopener">Open on GitHub ↗</a></div></div>`;
+  if (!dlg.open) dlg.showModal();
+  dlg.querySelector('.mb').scrollTop = 0;
+}
+document.addEventListener('click', (e) => {
+  if (e.target.closest('a')) return;
+  const pk = e.target.closest('[data-pack]'); if (pk) { openPack(pk.dataset.pack); return; }
+  const wr = e.target.closest('[data-write]'); if (wr) { writeSummary(wr.dataset.write); return; }
+  const ld = e.target.closest('[data-lead]'); if (ld) { openLead(+ld.dataset.lead); return; }
+  const op = e.target.closest('button[data-open]'); if (op) { openSub(+op.dataset.open); }
+});
+
+// ================= Add / edit / remove people =================
+FORMS.team = {
+  title: 'Add a person', sub: 'Management can change any department; team leads their own. Applied automatically within a minute.',
+  template: '6-team-change.yml',
+  fields: [
+    { row: [
+      { id: 'action', label: 'Change', type: 'select', options: ['Add person', 'Update person', 'Remove person'], req: true },
+      { id: 'name', label: 'Full name', type: 'person', req: true } ] },
+    { row: [
+      { id: 'department', label: 'Department', type: 'dept', hint: 'Required when adding' },
+      { id: 'also', label: 'Also in (optional)', type: 'dept' } ] },
+    { row: [
+      { id: 'email', label: 'Email', type: 'text', ph: 'name@planetmedia.in', hint: 'They get topic emails' },
+      { id: 'github', label: 'GitHub username', type: 'text', hint: 'Needed for team leads' } ] },
+    { id: 'role', label: 'Role', type: 'select', options: ['Member', 'Team lead'] },
+    { id: 'reason', label: 'Note', type: 'text', ph: 'e.g. joined on 1 Dec' },
+  ],
+  validate(v) {
+    if (v.action === 'Add person' && !v.department) return ['department', 'Please choose a department for the new person.'];
+    if (v.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.email)) return ['email', 'That email address doesn’t look right.'];
+    return null;
+  },
+};
+function teamForm(preset, title) {
+  openForm('team', preset);
+  dlgTitle.textContent = title;
+  const form = dlg.querySelector('form');
+  const sync = () => {
+    const rm = form.elements.action.value === 'Remove person';
+    ['department', 'also', 'email', 'github', 'role'].forEach((k) => { const box = form.elements[k].closest('.fld'); box.style.display = rm ? 'none' : ''; });
+    form.querySelectorAll('.two').forEach((r) => { r.style.display = [...r.querySelectorAll('.fld')].every((b) => b.style.display === 'none') ? 'none' : ''; });
+  };
+  form.elements.action.addEventListener('change', sync); sync();
+}
+document.addEventListener('click', (e) => {
+  const add = e.target.closest('[data-addperson]');
+  if (add) { const d = D.departments.find((x) => x.code === add.dataset.addperson); store.del('rnd-draft-team'); teamForm({ action: 'Add person', name: '', department: d ? d.name : '', also: '', email: '', github: '', role: 'Member', reason: '' }, d ? `Add a person to ${d.name}` : 'Add a person'); return; }
+  const pe = e.target.closest('[data-person]');
+  if (pe) {
+    const name = pe.dataset.person;
+    const ds = D.departments.filter((d) => (d.team || []).some((p) => p.name === name));
+    const me = ds.flatMap((d) => d.team).find((p) => p.name === name) || {};
+    store.del('rnd-draft-team');
+    teamForm({ action: 'Update person', name, department: ds[0] ? ds[0].name : '', also: ds[1] ? ds[1].name : '', email: '', github: me.github || '', role: me.lead ? 'Team lead' : 'Member', reason: '' }, `Edit or remove ${name}`);
+    const form = dlg.querySelector('form');
+    form.elements.email.placeholder = me.email ? 'Leave blank to keep the current email' : 'No email on file — add one';
+    const rm = document.createElement('button'); rm.type = 'button'; rm.className = 'btn'; rm.style.color = 'var(--crit)'; rm.textContent = 'Remove from team';
+    rm.onclick = () => { form.elements.action.value = 'Remove person'; form.elements.action.dispatchEvent(new Event('change')); form.requestSubmit(); };
+    form.querySelector('.mf .btn[data-close]').before(rm);
+  }
+});
+document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches('[data-person]')) e.target.click(); });
+
+fetch('data.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
+  D = d;
+  document.title = `${d.org} — R&D Dashboard`;
+  title.textContent = `${d.org} — R&D Dashboard`;
+  updated.textContent = `Updated ${new Date(d.generatedAt).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })}`;
+  const base = `https://github.com/${d.repo}`;
+  actions.innerHTML = `<button class="btn primary" data-submit="">Submit research</button>
+    <button class="btn" data-idea>Suggest an idea</button>
+    <a class="btn" href="${base}/issues?q=is%3Aopen+label%3Atype%3Atopic+label%3Astatus%3Aopen">Open topics</a>`;
+  d.departments.forEach((x) => fDept.add(new Option(x.name, x.code)));
+  (d.months || []).forEach((m) => fCycle.add(new Option(monthName(m), m)));
+  foot.innerHTML = `Data from GitHub issues in <a href="${base}">${esc(d.repo)}</a>. Rebuilt automatically after every change.`;
+  render();
+}).catch(() => { updated.textContent = 'No data yet — run the "R&D dashboard" workflow once.'; });
+</script>
+</body>
+</html>
