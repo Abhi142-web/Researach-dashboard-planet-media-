@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T18:37:09.635Z",
+ "generatedAt": "2026-12-05T18:51:50.015Z",
  "today": "2026-12-06",
  "currentMonth": "2026-12",
  "months": [
@@ -157,7 +157,7 @@
    "team": [
     {
      "name": "Abhijai J",
-     "email": false,
+     "email": true,
      "github": "",
      "lead": false
     }
@@ -175,15 +175,13 @@
   {
    "code": "WEB",
    "name": "Website Development",
-   "members": 7,
+   "members": 5,
    "people": [
     "Anupa Sebastian",
     "Ragapriya G",
     "Prabhakaran J",
     "Aishwarya KS",
-    "Anjana KV",
-    "Albert Joseph",
-    "Siji Raju"
+    "Albert Joseph"
    ],
    "team": [
     {
@@ -211,20 +209,8 @@
      "lead": false
     },
     {
-     "name": "Anjana KV",
-     "email": true,
-     "github": "",
-     "lead": false
-    },
-    {
      "name": "Albert Joseph",
      "email": false,
-     "github": "",
-     "lead": false
-    },
-    {
-     "name": "Siji Raju",
-     "email": true,
      "github": "",
      "lead": false
     }
@@ -524,9 +510,25 @@
   {
    "code": "QA",
    "name": "Software Testing / QA",
-   "members": 0,
-   "people": [],
-   "team": [],
+   "members": 2,
+   "people": [
+    "Anjana KV",
+    "Nayana"
+   ],
+   "team": [
+    {
+     "name": "Anjana KV",
+     "email": true,
+     "github": "",
+     "lead": false
+    },
+    {
+     "name": "Nayana",
+     "email": true,
+     "github": "",
+     "lead": false
+    }
+   ],
    "leads": [],
    "topics": 1,
    "planned": 1,
@@ -540,9 +542,18 @@
   {
    "code": "SHP",
    "name": "Shopify Development",
-   "members": 0,
-   "people": [],
-   "team": [],
+   "members": 1,
+   "people": [
+    "Siji Raju"
+   ],
+   "team": [
+    {
+     "name": "Siji Raju",
+     "email": true,
+     "github": "",
+     "lead": false
+    }
+   ],
    "leads": [],
    "topics": 1,
    "planned": 1,
@@ -573,7 +584,7 @@
    "start": "",
    "due": "",
    "assigned": false,
-   "members": 0,
+   "members": 1,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
@@ -599,7 +610,7 @@
    "start": "2026-12-06",
    "due": "2026-12-31",
    "assigned": true,
-   "members": 0,
+   "members": 1,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
@@ -625,7 +636,7 @@
    "start": "",
    "due": "",
    "assigned": false,
-   "members": 0,
+   "members": 2,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
@@ -651,7 +662,7 @@
    "start": "2026-12-06",
    "due": "2026-12-31",
    "assigned": true,
-   "members": 0,
+   "members": 2,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
@@ -1041,7 +1052,7 @@
    "start": "",
    "due": "",
    "assigned": false,
-   "members": 7,
+   "members": 5,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
@@ -1067,7 +1078,7 @@
    "start": "2026-12-06",
    "due": "2026-12-31",
    "assigned": true,
-   "members": 7,
+   "members": 5,
    "submissions": 0,
    "approved": 0,
    "withLead": 0,
@@ -1249,7 +1260,7 @@
    "start": "2026-11-11",
    "due": "2026-11-25",
    "assigned": true,
-   "members": 7,
+   "members": 5,
    "submissions": 1,
    "approved": 0,
    "withLead": 1,
@@ -1275,7 +1286,7 @@
    "start": "2026-11-11",
    "due": "2026-11-25",
    "assigned": true,
-   "members": 7,
+   "members": 5,
    "submissions": 1,
    "approved": 0,
    "withLead": 1,
@@ -1301,7 +1312,7 @@
    "start": "2026-10-01",
    "due": "2026-10-30",
    "assigned": true,
-   "members": 7,
+   "members": 5,
    "submissions": 1,
    "approved": 0,
    "withLead": 1,
@@ -1327,7 +1338,7 @@
    "start": "2026-10-01",
    "due": "2026-10-30",
    "assigned": true,
-   "members": 7,
+   "members": 5,
    "submissions": 1,
    "approved": 0,
    "withLead": 1,
@@ -1353,7 +1364,7 @@
    "start": "2026-10-01",
    "due": "2026-10-30",
    "assigned": true,
-   "members": 7,
+   "members": 5,
    "submissions": 1,
    "approved": 0,
    "withLead": 1,
@@ -1379,7 +1390,7 @@
    "start": "2026-10-01",
    "due": "2026-11-02",
    "assigned": true,
-   "members": 7,
+   "members": 5,
    "submissions": 1,
    "approved": 0,
    "withLead": 1,
@@ -1405,7 +1416,7 @@
    "start": "2026-10-01",
    "due": "2026-10-30",
    "assigned": true,
-   "members": 7,
+   "members": 5,
    "submissions": 1,
    "approved": 0,
    "withLead": 1,

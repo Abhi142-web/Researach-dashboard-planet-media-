@@ -1,6 +1,6 @@
 # Planet Media — R&D Dashboard
 
-<sub>Auto-generated 2026-12-05 18:37 UTC · do not edit by hand</sub>
+<sub>Auto-generated 2026-12-05 18:51 UTC · do not edit by hand</sub>
 
 | Open topics | Submissions | Awaiting review | Approved / combined | Developments active | Developments completed | Avg review score |
 |---|---|---|---|---|---|---|
@@ -21,13 +21,15 @@
 | Project Management | [#36](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/36) RES-PM-002 Automated Project Documentation & Knowledge Management | Open for research |
 | HR | [#38](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/38) RES-HR-002 Employee Skill Mapping & Development Framework | Open for research |
 | Operations | [#40](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/40) RES-OPS-002 Internal Workflow & Approval Automation | Open for research |
+| Software Testing / QA | [#42](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/42) RES-QA-001 API & Integration Testing | Open for research |
+| Shopify Development | [#44](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/44) RES-SHP-001 Shopify App Development | Open for research |
 
 ## 🎯 Open topics
 
 | ID | Topic | Dept | Due | Submitted |
 |---|---|---|---|---|
-| [#44](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/44) RES-SHP-001 | Shopify App Development | SHP | 2026-12-31 | 0 |
-| [#42](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/42) RES-QA-001 | API & Integration Testing | QA | 2026-12-31 | 0 |
+| [#44](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/44) RES-SHP-001 | Shopify App Development | SHP | 2026-12-31 | 0/1 |
+| [#42](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/42) RES-QA-001 | API & Integration Testing | QA | 2026-12-31 | 0/2 |
 | [#40](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/40) RES-OPS-002 | Internal Workflow & Approval Automation | OPS | 2026-12-31 | 0/1 |
 | [#38](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/38) RES-HR-002 | Employee Skill Mapping & Development Framework | HR | 2026-12-31 | 0/2 |
 | [#36](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/36) RES-PM-002 | Automated Project Documentation & Knowledge Management | PM | 2026-12-31 | 0/1 |
@@ -35,7 +37,7 @@
 | [#32](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/32) RES-BIZ-001 | API Integration & Development Automation | BIZ | 2026-12-31 | 0/8 |
 | [#30](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/30) RES-UX-002 | UI/UX Design & Review Automation | UX | 2026-12-31 | 0/2 |
 | [#28](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/28) RES-CRE-002 | AI-Powered Creative Production Workflow | CRE | 2026-12-31 | 0/2 |
-| [#26](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/26) RES-WEB-008 | Website Performance & Quality Assurance Framework | WEB | 2026-12-31 | 0/7 |
+| [#26](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/26) RES-WEB-008 | Website Performance & Quality Assurance Framework | WEB | 2026-12-31 | 0/5 |
 | [#24](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/24) RES-ADS-002 | Paid Ads Reporting & Campaign Management Automation | ADS | 2026-12-31 | 0/1 |
 | [#22](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/22) RES-SOC-003 | Social Media Content Production & Reporting Automation | SOC | 2026-12-31 | 0/1 |
 | [#20](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/20) RES-SEO-003 | SEO Research & Reporting Automation | SEO | 2026-12-31 | 0/6 |
@@ -78,7 +80,7 @@
 | SEO | 6 | 3 | 8 | 6/6 | 0 | 0 | 0 | 0 |
 | Social Media | 1 | 3 | 2 | 1/1 | 0 | 0 | 0 | 0 |
 | Paid Ads | 1 | 2 | 1 | 1/1 | 0 | 0 | 0 | 0 |
-| Website Development | 7 | 8 | 7 | 5/7 | 0 | 0 | 0 | 0 |
+| Website Development | 5 | 8 | 7 | 5/5 | 0 | 0 | 0 | 0 |
 | Creative / Content | 2 | 2 | 2 | 2/2 | 0 | 0 | 0 | 0 |
 | UI/UX | 2 | 2 | 1 | 1/2 | 0 | 0 | 0 | 0 |
 | Business Solutions | 8 | 1 | 0 | 0/8 | 0 | 0 | 0 | 0 |
@@ -87,8 +89,8 @@
 | HR | 2 | 2 | 1 | 1/2 | 0 | 0 | 0 | 0 |
 | Operations | 1 | 2 | 1 | 1/1 | 0 | 0 | 0 | 0 |
 | Business Development | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Software Testing / QA | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Shopify Development | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Software Testing / QA | 2 | 1 | 0 | 0/2 | 0 | 0 | 0 | 0 |
+| Shopify Development | 1 | 1 | 0 | 0/1 | 0 | 0 | 0 | 0 |
 
 ## 🛠️ Development pipeline
 
