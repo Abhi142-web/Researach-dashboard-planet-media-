@@ -1,0 +1,11 @@
+{
+  "name": "planet-media-rnd",
+  "private": true,
+  "description": "Planet Media R&D system on GitHub Issues + Actions",
+  "scripts": {
+    "test": "node tests/e2e.test.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
