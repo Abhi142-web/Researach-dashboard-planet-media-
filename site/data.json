@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T00:44:34.194Z",
+ "generatedAt": "2026-12-06T04:27:51.169Z",
  "today": "2026-12-06",
  "currentMonth": "2026-12",
  "months": [
@@ -605,7 +605,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Research Shopify APIs, app extensions and custom app development to build additional functionality for Shopify stores.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -657,7 +657,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Research methods to test API endpoints, data exchanges, third-party integrations and application functionality.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1073,7 +1073,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Develop standardised testing for website speed, mobile responsiveness, functionality, accessibility and technical quality before delivery.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1252,10 +1252,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "React.js & Component-Based Architecture",
    "start": "2026-11-11",
    "due": "2026-11-25",
@@ -1278,10 +1279,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Automated Testing Framework",
    "start": "2026-11-11",
    "due": "2026-11-25",
@@ -1304,10 +1306,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Automated task & milestone tracking (QA)",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1330,10 +1333,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Shopify App Development",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1356,10 +1360,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Custom Plugin Development",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1382,10 +1387,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Theme Development – ThemeForest & WordPress Theme Research",
    "start": "2026-10-01",
    "due": "2026-11-02",
@@ -1408,10 +1414,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Generative AI in Software Development",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1434,10 +1441,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "AI-driven UX optimisation",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1460,10 +1468,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Social Listening & Audience Sentiment",
    "start": "2026-11-11",
    "due": "2026-11-25",
@@ -1486,10 +1495,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "AI-powered social media automation & scheduling",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1512,10 +1522,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Integrated Marketing Strategy & Cross-Department Workflow Development",
    "start": "2026-11-11",
    "due": "2026-11-25",
@@ -1538,10 +1549,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "SEO automation & predictive ranking",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1564,10 +1576,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Automated task & milestone tracking",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1590,10 +1603,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Leadership Training – \"Discipline Framework\"",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1616,10 +1630,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "AI-powered recruitment funnels",
    "start": "2026-10-01",
    "due": "2026-10-30",
@@ -1642,10 +1657,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
-    "imported"
+    "imported",
+    "lead-reminded"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "objective": "Asset Library with smart tagging",
    "start": "2026-10-01",
    "due": "2026-10-30",
