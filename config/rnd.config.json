@@ -4,7 +4,9 @@
   "defaultCycleDays": 30,
   "dueSoonDays": 2,
   "reviewSlaDays": 5,
-  "reviewers": [],
+  "reviewers": [
+    "Abhi142-web"
+  ],
   "rubric": [
     {
       "key": "relevance",
@@ -87,7 +89,9 @@
   ],
   "email": {
     "enabled": true,
-    "management": [],
+    "management": [
+      "accounts@planetmedia.com.au"
+    ],
     "onTopicAssigned": true,
     "ccManagementOnTopicAssigned": false,
     "onDueSoon": true,

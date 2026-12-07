@@ -135,9 +135,13 @@
   .person.noemail { background: none; border: 1px dashed var(--serious); }
   .person i { font-style: normal; color: var(--ink-3); }
   footer { color: var(--ink-3); font-size: 12px; padding: 0 32px 32px; }
+  body.team .adm { display: none !important; }
+  .viewtag { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-left: 8px; vertical-align: middle; background: var(--accent-soft); color: var(--accent); }
+  .viewtag.admin { background: var(--ink); color: var(--surface); }
 </style>
 </head>
-<body>
+<body class="team">
+<script>window.ADMIN = new URLSearchParams(location.search).get('view') === 'admin'; if (window.ADMIN) document.body.className = 'admin';</script>
 <header>
   <div>
     <h1 id="title">R&amp;D Dashboard</h1>
@@ -179,17 +183,17 @@
     <div style="overflow-x:auto"><table id="subs" class="clickable"></table></div>
   </section>
 
-  <section class="card span-6">
+  <section class="card span-6 adm">
     <h2>Waiting for team leads <small>leads: /forward · /revise · /notuseful</small></h2>
     <div class="scroll"><table id="leadQueue" class="clickable"></table></div>
   </section>
-  <section class="card span-6">
+  <section class="card span-6 adm">
     <h2>Management review <small>team summaries · and research from teams without a lead</small></h2>
     <div class="scroll"><table id="queue" class="clickable"></table></div>
   </section>
 
   <section class="card span-12" id="teamCard">
-    <h2><span>Team by department</span> <span class="people" style="align-items:center"><small id="teamNote"></small><button class="btn sm primary" data-addperson="">+ Add person</button></span></h2>
+    <h2><span>Team by department</span> <span class="people" style="align-items:center"><small id="teamNote"></small><button class="btn sm primary adm" data-addperson="">+ Add person</button></span></h2>
     <div class="mgrid" id="teamGrid"></div>
   </section>
 
@@ -198,7 +202,7 @@
     <div class="kanban" id="kanban"></div>
   </section>
 
-  <section class="card span-7">
+  <section class="card span-7 adm">
     <h2>Departments</h2>
     <div class="scroll"><table id="depts"></table></div>
   </section>
@@ -254,13 +258,17 @@ function render() {
     const t = monthAssigned().find((x) => x.dept === d.code);
     if (t) return `<div class="mcell"><div class="dn"><span>${esc(d.name)}</span>${pill(t.status)}</div><div class="tt"><span class="id">${esc(t.id)}</span> ${esc(t.title)}</div><div class="sg">Due ${fmt(t.due)} · ${t.submissions}/${t.members} submitted${(d.leads || []).length ? `<br>Lead ${esc(d.leads.join(', '))}: ${t.withLead} to review · ${t.forwarded} forwarded · summary ${t.leadSummary ? '✓' : 'not yet'}` : ''}</div><div class="people">${t.status === 'open' ? `<button class="btn sm" data-submit="${esc(t.id)}">Submit research</button>` : ''}<button class="btn sm" data-pack="${esc(t.id)}">Team pack</button></div></div>`;
     const sug = suggestionFor(d.code);
-    return `<div class="mcell todo"><div class="dn"><span>${esc(d.name)}</span><span class="pill" style="--c:var(--neutral)">Not assigned</span></div>${sug ? `<div class="sg">Suggested: ${esc(sug.title)}</div>` : '<div class="sg">No suggestion in the topic library</div>'}<button class="btn sm primary" data-assign="${esc(d.code)}">Assign topic</button></div>`;
+    return `<div class="mcell todo"><div class="dn"><span>${esc(d.name)}</span><span class="pill" style="--c:var(--neutral)">Not assigned</span></div>${!ADMIN ? '<div class="sg">Your topic will appear here once management assigns it</div>' : sug ? `<div class="sg">Suggested: ${esc(sug.title)}</div>` : '<div class="sg">No suggestion in the topic library</div>'}${ADMIN ? `<button class="btn sm primary" data-assign="${esc(d.code)}">Assign topic</button>` : ''}</div>`;
   }).join('');
 
   const allPeople = D.departments.flatMap((d) => d.team || []);
   const withEmail = allPeople.filter((p) => p.email).length;
-  teamNote.textContent = `${allPeople.length} people · ${withEmail} with email on file · click a name to edit or remove`;
-  teamGrid.innerHTML = D.departments.filter((d) => ((d.team || []).length || ['SEO','SOC','ADS','WEB','CRE','UX','BIZ','CLD','PM','HR','OPS'].includes(d.code)) && (!fDept.value || d.code === fDept.value)).map((d) =>
+  teamNote.textContent = ADMIN ? `${allPeople.length} people · ${withEmail} with email on file · click a name to edit or remove` : `${allPeople.length} people`;
+  if (!ADMIN) {
+    teamGrid.innerHTML = D.departments.filter((d) => (d.team || []).length && (!fDept.value || d.code === fDept.value)).map((d) =>
+      `<div class="mcell"><div class="dn"><span>${esc(d.name)}</span><span class="meta">${d.team.length}</span></div><div class="people">${d.team.slice().sort((a, b) => b.lead - a.lead).map((p) =>
+        `<span class="person" ${p.lead ? 'style="background:var(--accent-soft);border:1px solid var(--accent)"' : ''}>${p.lead ? '★ ' : ''}${esc(p.name)}${p.lead ? ' <i>lead</i>' : ''}</span>`).join('')}</div></div>`).join('');
+  } else teamGrid.innerHTML = D.departments.filter((d) => ((d.team || []).length || ['SEO','SOC','ADS','WEB','CRE','UX','BIZ','CLD','PM','HR','OPS'].includes(d.code)) && (!fDept.value || d.code === fDept.value)).map((d) =>
     `<div class="mcell"><div class="dn"><span>${esc(d.name)}</span><span class="people" style="align-items:center"><span class="meta">${d.team.length}</span><button class="btn sm" data-addperson="${esc(d.code)}" title="Add someone to ${esc(d.name)}">+ Add</button></span></div>${(d.leads || []).length ? '' : '<div class="sg">No team lead set — research goes straight to management</div>'}<div class="people">${d.team.slice().sort((a, b) => b.lead - a.lead).map((p) =>
       `<span class="person ${p.email ? '' : 'noemail'}" role="button" tabindex="0" style="cursor:pointer" data-person="${esc(p.name)}" data-pdept="${esc(d.code)}" ${p.lead ? 'style="background:var(--accent-soft);border:1px solid var(--accent)"' : ''} data-tip="Click to edit or remove · ${p.lead ? 'Team lead · ' : ''}${p.email ? 'Gets emails' : 'No email on file — will not receive emails'}${p.github ? ' · GitHub @' + esc(p.github) : (p.lead ? ' · needs a GitHub username to use lead commands' : '')}">${p.lead ? '★ ' : ''}${p.email ? '✉️ ' : ''}${esc(p.name)}${p.lead ? ' <i>lead</i>' : ''}${p.email ? '' : ' <i>no email</i>'}</span>`).join('')}</div></div>`).join('');
 
@@ -273,7 +281,7 @@ function render() {
     ['Developments', devs.filter((d) => d.status !== 'completed').length, `${devs.filter((d) => d.status === 'completed').length} completed`],
     ['Avg review score', scored.length ? (scored.reduce((a, s) => a + s.score, 0) / scored.length).toFixed(1) : '—', scored.length ? `out of 5 · ${scored.length} scored` : 'no scores yet'],
     ['Missing attachment', noAtt.length, 'need a file or link'],
-  ].map(([l, v, n]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="n">${esc(n)}</div></div>`).join('');
+  ].filter((_, i) => ADMIN || [0, 1, 4, 5].includes(i)).map(([l, v, n]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="n">${esc(n)}</div></div>`).join('');
 
   topicsEl.innerHTML = open.map((t) => {
     const pct = t.members ? Math.min(100, Math.round(t.submissions / t.members * 100)) : 0;
@@ -281,7 +289,7 @@ function render() {
     const dueTxt = left == null ? '' : left < 0 ? `${-left}d overdue` : left === 0 ? 'due today' : `${left}d left`;
     return `<div class="topic"><div class="row"><div><span class="id">${esc(t.id)}</span> <button class="tbtn" data-topic="${esc(t.id)}" title="Show this topic's submissions">${esc(t.title)}</button></div><span class="meta">${esc(deptName(t.dept))} · ${fmt(t.due)} · ${dueTxt} <button class="btn sm" data-pack="${esc(t.id)}">Team pack</button> <button class="btn sm" data-submit="${esc(t.id)}">Submit</button></span></div>
       <div class="row"><div class="bar" style="flex:1" data-tip="${t.submissions} of ${t.members || '?'} members submitted"><span style="width:${pct}%"></span></div><span class="meta">${t.submissions}${t.members ? ' / ' + t.members : ''}</span></div></div>`;
-  }).join('') || `<div class="empty">No topics open right now. ${monthName(D.currentMonth)} topics haven’t been assigned yet — use <b>Assign topic</b> above.</div>`;
+  }).join('') || `<div class="empty">No topics open right now. ${monthName(D.currentMonth)} topics haven’t been assigned yet${ADMIN ? ' — use <b>Assign topic</b> above' : ''}.</div>`;
 
   const counts = D.departments.map((d) => ({ name: d.name, code: d.code, n: subs.filter((s) => s.dept === d.code).length, c: new Set(subs.filter((s) => s.dept === d.code).map((s) => s.researcher.toLowerCase())).size, m: d.members }))
     .filter((d) => d.n > 0).sort((a, b) => b.n - a.n);
@@ -746,12 +754,12 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.
 fetch('data.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
   D = d;
   document.title = `${d.org} — R&D Dashboard`;
-  title.textContent = `${d.org} — R&D Dashboard`;
+  title.innerHTML = `${esc(d.org)} — R&amp;D Dashboard <span class="viewtag ${ADMIN ? 'admin' : ''}">${ADMIN ? 'Admin view' : 'Team view'}</span>`;
   updated.textContent = `Updated ${new Date(d.generatedAt).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })}`;
   const base = `https://github.com/${d.repo}`;
   actions.innerHTML = `<button class="btn primary" data-submit="">Submit research</button>
     <button class="btn" data-idea>Suggest an idea</button>
-    <a class="btn" href="${base}/issues?q=is%3Aopen+label%3Atype%3Atopic+label%3Astatus%3Aopen">Open topics</a>`;
+    <a class="btn" href="${base}/issues?q=is%3Aopen+label%3Atype%3Atopic+label%3Astatus%3Aopen">Open topics</a>${ADMIN ? `<a class="btn" href="${base}/issues?q=is%3Aopen+label%3Atype%3Alead-summary">Team summaries</a><a class="btn" href="./">Switch to team view</a>` : ''}`;
   d.departments.forEach((x) => fDept.add(new Option(x.name, x.code)));
   (d.months || []).forEach((m) => fCycle.add(new Option(monthName(m), m)));
   foot.innerHTML = `Data from GitHub issues in <a href="${base}">${esc(d.repo)}</a>. Rebuilt automatically after every change.`;
