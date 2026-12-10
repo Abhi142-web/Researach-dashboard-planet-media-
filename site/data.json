@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T01:13:38.200Z",
+ "generatedAt": "2026-12-10T05:11:14.990Z",
  "today": "2026-12-10",
  "currentMonth": "2026-12",
  "months": [
@@ -605,7 +605,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research Shopify APIs, app extensions and custom app development to build additional functionality for Shopify stores.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -657,7 +657,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research methods to test API endpoints, data exchanges, third-party integrations and application functionality.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -709,7 +709,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research and implement automated internal requests, approvals, documentation and recurring operational activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -761,7 +761,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Develop a structured process to identify skill gaps, training requirements and employee development opportunities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -813,7 +813,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research ways to automate project documentation, meeting records, task handover notes, decision tracking and knowledge retrieval using AI.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -865,7 +865,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Develop a centralised internal dashboard to monitor servers, hosting accounts, resource usage and uptime.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -917,7 +917,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research reusable API integration methods, automated testing and tools to reduce repetitive software development work.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -969,7 +969,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research tools and processes to improve prototyping, design reviews, feedback collection and design handovers.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1021,7 +1021,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research AI tools to improve the internal production of images, videos, advertisements and other creative assets.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1073,7 +1073,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Develop standardised testing for website speed, mobile responsiveness, functionality, accessibility and technical quality before delivery.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1125,7 +1125,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research ways to automate campaign reporting, performance tracking, routine checks and internal campaign management activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1177,7 +1177,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research ways to streamline content planning, approvals, scheduling, performance reporting and repetitive activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1229,7 +1229,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "objective": "Research ways to automate keyword research, website audits, competitor analysis, reporting and routine SEO activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1765,10 +1765,11 @@
    "month": "2026-11",
    "flags": [
     "incomplete",
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-SEO-002",
    "researcher": "Cinderella Peter",
    "stage": "final",
@@ -1797,10 +1798,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-CLD-002",
    "researcher": "Claire Bobby",
    "stage": "final",
@@ -1829,10 +1831,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-SEO-002",
    "researcher": "Adithya Unni",
    "stage": "final",
@@ -1901,10 +1904,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-CLD-002",
    "researcher": "Angel Joseph",
    "stage": "final",
@@ -1933,10 +1937,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-SEO-002",
    "researcher": "Bobin John",
    "stage": "final",
@@ -2045,10 +2050,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-OPS-001",
    "researcher": "Treesa Sebastian",
    "stage": "final",
@@ -2109,10 +2115,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-CRE-001",
    "researcher": "Srudhin Chandran",
    "stage": "final",
@@ -2141,10 +2148,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-HR-001",
    "researcher": "Sreya Madhu",
    "stage": "final",
@@ -2173,10 +2181,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-WEB-007",
    "researcher": "Siji Raju",
    "stage": "final",
@@ -2205,10 +2214,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-WEB-004",
    "researcher": "Siji Raju",
    "stage": "final",
@@ -2237,10 +2247,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-SEO-001",
    "researcher": "Safrin Basheer",
    "stage": "final",
@@ -2270,10 +2281,11 @@
    "month": "2026-10",
    "flags": [
     "incomplete",
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-WEB-003",
    "researcher": "Ragapriya G",
    "stage": "final",
@@ -2302,10 +2314,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-WEB-002",
    "researcher": "Prabhakaran J",
    "stage": "final",
@@ -2334,10 +2347,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-SEO-002",
    "researcher": "Kukku Paul",
    "stage": "final",
@@ -2366,10 +2380,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-SEO-001",
    "researcher": "Kukku Paul",
    "stage": "final",
@@ -2398,10 +2413,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-CLD-001",
    "researcher": "Claire Bobby",
    "stage": "final",
@@ -2463,10 +2479,11 @@
    "month": "2026-10",
    "flags": [
     "needs-attachment",
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-UX-001",
    "researcher": "Aparna Visakh",
    "stage": "final",
@@ -2527,10 +2544,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-WEB-001",
    "researcher": "Albert Joseph",
    "stage": "final",
@@ -2559,10 +2577,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-SEO-001",
    "researcher": "Adithya Unni",
    "stage": "final",
@@ -2591,10 +2610,11 @@
    "state": "open",
    "month": "2026-11",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-WEB-006",
    "researcher": "Anjana KV",
    "stage": "final",
@@ -2623,10 +2643,11 @@
    "state": "open",
    "month": "2026-10",
    "flags": [
+    "review-overdue",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "researchId": "RES-WEB-005",
    "researcher": "Anjana KV",
    "stage": "final",
