@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T13:13:40.481Z",
- "today": "2026-12-11",
+ "generatedAt": "2026-12-11T19:00:29.960Z",
+ "today": "2026-12-12",
  "currentMonth": "2026-12",
  "months": [
   "2026-10",
@@ -590,7 +590,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 44,
@@ -642,7 +642,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 42,
@@ -694,7 +694,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 40,
@@ -746,7 +746,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 38,
@@ -798,7 +798,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 36,
@@ -850,7 +850,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 34,
@@ -902,7 +902,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 32,
@@ -954,7 +954,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 30,
@@ -1006,7 +1006,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 28,
@@ -1058,7 +1058,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 26,
@@ -1110,7 +1110,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 24,
@@ -1162,7 +1162,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 22,
@@ -1214,7 +1214,7 @@
    "withLead": 0,
    "forwarded": 0,
    "leadSummary": null,
-   "leadDue": "2026-12-14"
+   "leadDue": "2026-12-15"
   },
   {
    "number": 20,
@@ -1786,7 +1786,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 71,
@@ -1819,7 +1819,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 70,
@@ -1852,7 +1852,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 69,
@@ -1925,7 +1925,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 67,
@@ -1958,7 +1958,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 66,
@@ -2071,7 +2071,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 63,
@@ -2136,7 +2136,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 61,
@@ -2169,7 +2169,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 60,
@@ -2202,7 +2202,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 59,
@@ -2235,7 +2235,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 58,
@@ -2268,7 +2268,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 57,
@@ -2302,7 +2302,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 56,
@@ -2335,7 +2335,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 55,
@@ -2368,7 +2368,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 54,
@@ -2401,7 +2401,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 53,
@@ -2434,7 +2434,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 52,
@@ -2500,7 +2500,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 50,
@@ -2565,7 +2565,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 48,
@@ -2598,7 +2598,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 47,
@@ -2631,7 +2631,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   },
   {
    "number": 46,
@@ -2664,7 +2664,7 @@
    "reviewList": [],
    "reviews": 0,
    "score": null,
-   "waitingDays": 6
+   "waitingDays": 7
   }
  ],
  "leadSummaries": [],
