@@ -1,6 +1,6 @@
 # Planet Media — R&D Dashboard
 
-<sub>Auto-generated 2026-12-13 12:57 UTC · do not edit by hand</sub>
+<sub>Auto-generated 2026-12-13 18:56 UTC · do not edit by hand</sub>
 
 | Open topics | Submissions | Awaiting review | Approved / combined | Developments active | Developments completed | Avg review score |
 |---|---|---|---|---|---|---|
@@ -46,32 +46,32 @@
 
 | Submission | Researcher | Dept | Waiting |
 |---|---|---|---|
-| [#72](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/72) RES-SEO-002-S04 | Cinderella Peter | SEO | 8d |
-| [#70](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/70) RES-SEO-002-S03 | Adithya Unni | SEO | 8d |
-| [#67](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/67) RES-SEO-002-S02 | Bobin John | SEO | 8d |
-| [#64](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/64) RES-OPS-001-S01 | Treesa Sebastian | OPS | 8d |
-| [#62](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/62) RES-CRE-001-S01 | Srudhin Chandran | CRE | 8d |
-| [#61](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/61) RES-HR-001-S01 | Sreya Madhu | HR | 8d |
-| [#60](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/60) RES-WEB-007-S01 | Siji Raju | WEB | 8d |
-| [#59](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/59) RES-WEB-004-S01 | Siji Raju | WEB | 8d |
-| [#58](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/58) RES-SEO-001-S04 | Safrin Basheer | SEO | 8d |
-| [#57](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/57) RES-WEB-003-S01 | Ragapriya G | WEB | 8d |
-| [#56](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/56) RES-WEB-002-S01 | Prabhakaran J | WEB | 8d |
-| [#55](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/55) RES-SEO-002-S01 | Kukku Paul | SEO | 8d |
-| [#54](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/54) RES-SEO-001-S03 | Kukku Paul | SEO | 8d |
-| [#51](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/51) RES-UX-001-S01 | Aparna Visakh | UX | 8d |
-| [#49](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/49) RES-WEB-001-S01 | Albert Joseph | WEB | 8d |
-| [#48](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/48) RES-SEO-001-S01 | Adithya Unni | SEO | 8d |
-| [#47](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/47) RES-WEB-006-S01 | Anjana KV | WEB | 8d |
-| [#46](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/46) RES-WEB-005-S01 | Anjana KV | WEB | 8d |
+| [#72](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/72) RES-SEO-002-S04 | Cinderella Peter | SEO | 9d |
+| [#70](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/70) RES-SEO-002-S03 | Adithya Unni | SEO | 9d |
+| [#67](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/67) RES-SEO-002-S02 | Bobin John | SEO | 9d |
+| [#64](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/64) RES-OPS-001-S01 | Treesa Sebastian | OPS | 9d |
+| [#62](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/62) RES-CRE-001-S01 | Srudhin Chandran | CRE | 9d |
+| [#61](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/61) RES-HR-001-S01 | Sreya Madhu | HR | 9d |
+| [#60](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/60) RES-WEB-007-S01 | Siji Raju | WEB | 9d |
+| [#59](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/59) RES-WEB-004-S01 | Siji Raju | WEB | 9d |
+| [#58](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/58) RES-SEO-001-S04 | Safrin Basheer | SEO | 9d |
+| [#57](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/57) RES-WEB-003-S01 | Ragapriya G | WEB | 9d |
+| [#56](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/56) RES-WEB-002-S01 | Prabhakaran J | WEB | 9d |
+| [#55](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/55) RES-SEO-002-S01 | Kukku Paul | SEO | 9d |
+| [#54](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/54) RES-SEO-001-S03 | Kukku Paul | SEO | 9d |
+| [#51](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/51) RES-UX-001-S01 | Aparna Visakh | UX | 9d |
+| [#49](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/49) RES-WEB-001-S01 | Albert Joseph | WEB | 9d |
+| [#48](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/48) RES-SEO-001-S01 | Adithya Unni | SEO | 9d |
+| [#47](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/47) RES-WEB-006-S01 | Anjana KV | WEB | 9d |
+| [#46](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/46) RES-WEB-005-S01 | Anjana KV | WEB | 9d |
 
 ## 🔍 Management review (oldest first)
 
 | Submission | Researcher | Dept | Waiting | Status | Flags |
 |---|---|---|---|---|---|
-| [#71](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/71) RES-CLD-002-S02 | Claire Bobby | CLD | 8d 🔴 | Submitted – awaiting review | review-overdue, imported |
-| [#68](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/68) RES-CLD-002-S01 | Angel Joseph | CLD | 8d 🔴 | Submitted – awaiting review | review-overdue, imported |
-| [#53](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/53) RES-CLD-001-S01 | Claire Bobby | CLD | 8d 🔴 | Submitted – awaiting review | review-overdue, imported |
+| [#71](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/71) RES-CLD-002-S02 | Claire Bobby | CLD | 9d 🔴 | Submitted – awaiting review | review-overdue, imported |
+| [#68](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/68) RES-CLD-002-S01 | Angel Joseph | CLD | 9d 🔴 | Submitted – awaiting review | review-overdue, imported |
+| [#53](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/53) RES-CLD-001-S01 | Claire Bobby | CLD | 9d 🔴 | Submitted – awaiting review | review-overdue, imported |
 
 ## 🏢 Departments
 
