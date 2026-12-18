@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:33:50.382Z",
+ "generatedAt": "2026-12-18T04:11:52.507Z",
  "today": "2026-12-18",
  "currentMonth": "2026-12",
  "months": [
@@ -602,10 +602,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research Shopify APIs, app extensions and custom app development to build additional functionality for Shopify stores.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -654,10 +655,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research methods to test API endpoints, data exchanges, third-party integrations and application functionality.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -706,10 +708,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research and implement automated internal requests, approvals, documentation and recurring operational activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -758,10 +761,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Develop a structured process to identify skill gaps, training requirements and employee development opportunities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -810,10 +814,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research ways to automate project documentation, meeting records, task handover notes, decision tracking and knowledge retrieval using AI.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -862,10 +867,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Develop a centralised internal dashboard to monitor servers, hosting accounts, resource usage and uptime.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -914,10 +920,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research reusable API integration methods, automated testing and tools to reduce repetitive software development work.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -966,10 +973,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research tools and processes to improve prototyping, design reviews, feedback collection and design handovers.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1018,10 +1026,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research AI tools to improve the internal production of images, videos, advertisements and other creative assets.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1070,10 +1079,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Develop standardised testing for website speed, mobile responsiveness, functionality, accessibility and technical quality before delivery.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1122,10 +1132,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research ways to automate campaign reporting, performance tracking, routine checks and internal campaign management activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1174,10 +1185,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research ways to streamline content planning, approvals, scheduling, performance reporting and repetitive activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1226,10 +1238,11 @@
    "state": "open",
    "month": "2026-12",
    "flags": [
+    "checkpoint-reminded",
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "objective": "Research ways to automate keyword research, website audits, competitor analysis, reporting and routine SEO activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
