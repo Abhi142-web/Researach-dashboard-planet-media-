@@ -1,77 +1,77 @@
 # Planet Media — R&D Dashboard
 
-<sub>Auto-generated 2026-12-31 12:40 UTC · do not edit by hand</sub>
+<sub>Auto-generated 2026-12-31 18:34 UTC · do not edit by hand</sub>
 
 | Open topics | Submissions | Awaiting review | Approved / combined | Developments active | Developments completed | Avg review score |
 |---|---|---|---|---|---|---|
 | **13** | **27** | **3** | **0** | **0** | **0** | **—** |
 
-## 📅 December 2026 topics
+## 📅 January 2027 topics
 
 | Department | Topic | Status |
 |---|---|---|
-| SEO | [#20](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/20) RES-SEO-003 SEO Research & Reporting Automation | Open for research |
-| Social Media | [#22](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/22) RES-SOC-003 Social Media Content Production & Reporting Automation | Open for research |
-| Paid Ads | [#24](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/24) RES-ADS-002 Paid Ads Reporting & Campaign Management Automation | Open for research |
-| Website Development | [#26](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/26) RES-WEB-008 Website Performance & Quality Assurance Framework | Open for research |
-| Creative / Content | [#28](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/28) RES-CRE-002 AI-Powered Creative Production Workflow | Open for research |
-| UI/UX | [#30](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/30) RES-UX-002 UI/UX Design & Review Automation | Open for research |
-| Business Solutions | [#32](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/32) RES-BIZ-001 API Integration & Development Automation | Open for research |
-| Cloud & DevOps | [#34](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/34) RES-CLD-003 Cloud Infrastructure Monitoring Dashboard | Open for research |
-| Project Management | [#36](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/36) RES-PM-002 Automated Project Documentation & Knowledge Management | Open for research |
-| HR | [#38](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/38) RES-HR-002 Employee Skill Mapping & Development Framework | Open for research |
-| Operations | [#40](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/40) RES-OPS-002 Internal Workflow & Approval Automation | Open for research |
-| Software Testing / QA | [#42](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/42) RES-QA-001 API & Integration Testing | Open for research |
-| Shopify Development | [#44](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/44) RES-SHP-001 Shopify App Development | Open for research |
+| SEO | _Not assigned yet_ | ⏳ |
+| Social Media | _Not assigned yet_ | ⏳ |
+| Paid Ads | _Not assigned yet_ | ⏳ |
+| Website Development | _Not assigned yet_ | ⏳ |
+| Creative / Content | _Not assigned yet_ | ⏳ |
+| UI/UX | _Not assigned yet_ | ⏳ |
+| Business Solutions | _Not assigned yet_ | ⏳ |
+| Cloud & DevOps | _Not assigned yet_ | ⏳ |
+| Project Management | _Not assigned yet_ | ⏳ |
+| HR | _Not assigned yet_ | ⏳ |
+| Operations | _Not assigned yet_ | ⏳ |
+| Software Testing / QA | _Not assigned yet_ | ⏳ |
+| Shopify Development | _Not assigned yet_ | ⏳ |
 
 ## 🎯 Open topics
 
 | ID | Topic | Dept | Due | Submitted |
 |---|---|---|---|---|
-| [#44](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/44) RES-SHP-001 | Shopify App Development | SHP | 2026-12-31 | 0/1 |
-| [#42](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/42) RES-QA-001 | API & Integration Testing | QA | 2026-12-31 | 0/2 |
-| [#40](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/40) RES-OPS-002 | Internal Workflow & Approval Automation | OPS | 2026-12-31 | 0/1 |
-| [#38](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/38) RES-HR-002 | Employee Skill Mapping & Development Framework | HR | 2026-12-31 | 0/2 |
-| [#36](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/36) RES-PM-002 | Automated Project Documentation & Knowledge Management | PM | 2026-12-31 | 0/1 |
-| [#34](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/34) RES-CLD-003 | Cloud Infrastructure Monitoring Dashboard | CLD | 2026-12-31 | 0/2 |
-| [#32](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/32) RES-BIZ-001 | API Integration & Development Automation | BIZ | 2026-12-31 | 0/8 |
-| [#30](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/30) RES-UX-002 | UI/UX Design & Review Automation | UX | 2026-12-31 | 0/2 |
-| [#28](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/28) RES-CRE-002 | AI-Powered Creative Production Workflow | CRE | 2026-12-31 | 0/2 |
-| [#26](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/26) RES-WEB-008 | Website Performance & Quality Assurance Framework | WEB | 2026-12-31 | 0/5 |
-| [#24](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/24) RES-ADS-002 | Paid Ads Reporting & Campaign Management Automation | ADS | 2026-12-31 | 0/1 |
-| [#22](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/22) RES-SOC-003 | Social Media Content Production & Reporting Automation | SOC | 2026-12-31 | 0/1 |
-| [#20](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/20) RES-SEO-003 | SEO Research & Reporting Automation | SEO | 2026-12-31 | 0/6 |
+| [#44](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/44) RES-SHP-001 | Shopify App Development | SHP | 2026-12-31 ⚠️ | 0/1 |
+| [#42](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/42) RES-QA-001 | API & Integration Testing | QA | 2026-12-31 ⚠️ | 0/2 |
+| [#40](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/40) RES-OPS-002 | Internal Workflow & Approval Automation | OPS | 2026-12-31 ⚠️ | 0/1 |
+| [#38](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/38) RES-HR-002 | Employee Skill Mapping & Development Framework | HR | 2026-12-31 ⚠️ | 0/2 |
+| [#36](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/36) RES-PM-002 | Automated Project Documentation & Knowledge Management | PM | 2026-12-31 ⚠️ | 0/1 |
+| [#34](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/34) RES-CLD-003 | Cloud Infrastructure Monitoring Dashboard | CLD | 2026-12-31 ⚠️ | 0/2 |
+| [#32](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/32) RES-BIZ-001 | API Integration & Development Automation | BIZ | 2026-12-31 ⚠️ | 0/8 |
+| [#30](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/30) RES-UX-002 | UI/UX Design & Review Automation | UX | 2026-12-31 ⚠️ | 0/2 |
+| [#28](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/28) RES-CRE-002 | AI-Powered Creative Production Workflow | CRE | 2026-12-31 ⚠️ | 0/2 |
+| [#26](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/26) RES-WEB-008 | Website Performance & Quality Assurance Framework | WEB | 2026-12-31 ⚠️ | 0/5 |
+| [#24](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/24) RES-ADS-002 | Paid Ads Reporting & Campaign Management Automation | ADS | 2026-12-31 ⚠️ | 0/1 |
+| [#22](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/22) RES-SOC-003 | Social Media Content Production & Reporting Automation | SOC | 2026-12-31 ⚠️ | 0/1 |
+| [#20](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/20) RES-SEO-003 | SEO Research & Reporting Automation | SEO | 2026-12-31 ⚠️ | 0/6 |
 
 ## 👤 Waiting for team leads
 
 | Submission | Researcher | Dept | Waiting |
 |---|---|---|---|
-| [#72](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/72) RES-SEO-002-S04 | Cinderella Peter | SEO | 26d |
-| [#70](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/70) RES-SEO-002-S03 | Adithya Unni | SEO | 26d |
-| [#67](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/67) RES-SEO-002-S02 | Bobin John | SEO | 26d |
-| [#64](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/64) RES-OPS-001-S01 | Treesa Sebastian | OPS | 26d |
-| [#62](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/62) RES-CRE-001-S01 | Srudhin Chandran | CRE | 26d |
-| [#61](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/61) RES-HR-001-S01 | Sreya Madhu | HR | 26d |
-| [#60](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/60) RES-WEB-007-S01 | Siji Raju | WEB | 26d |
-| [#59](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/59) RES-WEB-004-S01 | Siji Raju | WEB | 26d |
-| [#58](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/58) RES-SEO-001-S04 | Safrin Basheer | SEO | 26d |
-| [#57](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/57) RES-WEB-003-S01 | Ragapriya G | WEB | 26d |
-| [#56](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/56) RES-WEB-002-S01 | Prabhakaran J | WEB | 26d |
-| [#55](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/55) RES-SEO-002-S01 | Kukku Paul | SEO | 26d |
-| [#54](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/54) RES-SEO-001-S03 | Kukku Paul | SEO | 26d |
-| [#51](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/51) RES-UX-001-S01 | Aparna Visakh | UX | 26d |
-| [#49](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/49) RES-WEB-001-S01 | Albert Joseph | WEB | 26d |
-| [#48](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/48) RES-SEO-001-S01 | Adithya Unni | SEO | 26d |
-| [#47](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/47) RES-WEB-006-S01 | Anjana KV | WEB | 26d |
-| [#46](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/46) RES-WEB-005-S01 | Anjana KV | WEB | 26d |
+| [#72](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/72) RES-SEO-002-S04 | Cinderella Peter | SEO | 27d |
+| [#70](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/70) RES-SEO-002-S03 | Adithya Unni | SEO | 27d |
+| [#67](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/67) RES-SEO-002-S02 | Bobin John | SEO | 27d |
+| [#64](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/64) RES-OPS-001-S01 | Treesa Sebastian | OPS | 27d |
+| [#62](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/62) RES-CRE-001-S01 | Srudhin Chandran | CRE | 27d |
+| [#61](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/61) RES-HR-001-S01 | Sreya Madhu | HR | 27d |
+| [#60](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/60) RES-WEB-007-S01 | Siji Raju | WEB | 27d |
+| [#59](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/59) RES-WEB-004-S01 | Siji Raju | WEB | 27d |
+| [#58](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/58) RES-SEO-001-S04 | Safrin Basheer | SEO | 27d |
+| [#57](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/57) RES-WEB-003-S01 | Ragapriya G | WEB | 27d |
+| [#56](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/56) RES-WEB-002-S01 | Prabhakaran J | WEB | 27d |
+| [#55](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/55) RES-SEO-002-S01 | Kukku Paul | SEO | 27d |
+| [#54](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/54) RES-SEO-001-S03 | Kukku Paul | SEO | 27d |
+| [#51](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/51) RES-UX-001-S01 | Aparna Visakh | UX | 27d |
+| [#49](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/49) RES-WEB-001-S01 | Albert Joseph | WEB | 27d |
+| [#48](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/48) RES-SEO-001-S01 | Adithya Unni | SEO | 27d |
+| [#47](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/47) RES-WEB-006-S01 | Anjana KV | WEB | 27d |
+| [#46](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/46) RES-WEB-005-S01 | Anjana KV | WEB | 27d |
 
 ## 🔍 Management review (oldest first)
 
 | Submission | Researcher | Dept | Waiting | Status | Flags |
 |---|---|---|---|---|---|
-| [#71](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/71) RES-CLD-002-S02 | Claire Bobby | CLD | 26d 🔴 | Submitted – awaiting review | review-overdue, imported |
-| [#68](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/68) RES-CLD-002-S01 | Angel Joseph | CLD | 26d 🔴 | Submitted – awaiting review | review-overdue, imported |
-| [#53](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/53) RES-CLD-001-S01 | Claire Bobby | CLD | 26d 🔴 | Submitted – awaiting review | review-overdue, imported |
+| [#71](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/71) RES-CLD-002-S02 | Claire Bobby | CLD | 27d 🔴 | Submitted – awaiting review | review-overdue, imported |
+| [#68](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/68) RES-CLD-002-S01 | Angel Joseph | CLD | 27d 🔴 | Submitted – awaiting review | review-overdue, imported |
+| [#53](https://github.com/Abhi142-web/Researach-dashboard-planet-media-/issues/53) RES-CLD-001-S01 | Claire Bobby | CLD | 27d 🔴 | Submitted – awaiting review | review-overdue, imported |
 
 ## 🏢 Departments
 
