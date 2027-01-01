@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:35:30.787Z",
+ "generatedAt": "2027-01-01T04:22:12.226Z",
  "today": "2027-01-01",
  "currentMonth": "2027-01",
  "months": [
@@ -598,7 +598,7 @@
    "id": "RES-SHP-001",
    "title": "Shopify App Development",
    "dept": "SHP",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -607,7 +607,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research Shopify APIs, app extensions and custom app development to build additional functionality for Shopify stores.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -652,7 +652,7 @@
    "id": "RES-QA-001",
    "title": "API & Integration Testing",
    "dept": "QA",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -661,7 +661,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research methods to test API endpoints, data exchanges, third-party integrations and application functionality.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -706,7 +706,7 @@
    "id": "RES-OPS-002",
    "title": "Internal Workflow & Approval Automation",
    "dept": "OPS",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -715,7 +715,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research and implement automated internal requests, approvals, documentation and recurring operational activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -760,7 +760,7 @@
    "id": "RES-HR-002",
    "title": "Employee Skill Mapping & Development Framework",
    "dept": "HR",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -769,7 +769,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Develop a structured process to identify skill gaps, training requirements and employee development opportunities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -814,7 +814,7 @@
    "id": "RES-PM-002",
    "title": "Automated Project Documentation & Knowledge Management",
    "dept": "PM",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -823,7 +823,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research ways to automate project documentation, meeting records, task handover notes, decision tracking and knowledge retrieval using AI.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -868,7 +868,7 @@
    "id": "RES-CLD-003",
    "title": "Cloud Infrastructure Monitoring Dashboard",
    "dept": "CLD",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -877,7 +877,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Develop a centralised internal dashboard to monitor servers, hosting accounts, resource usage and uptime.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -922,7 +922,7 @@
    "id": "RES-BIZ-001",
    "title": "API Integration & Development Automation",
    "dept": "BIZ",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -931,7 +931,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research reusable API integration methods, automated testing and tools to reduce repetitive software development work.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -976,7 +976,7 @@
    "id": "RES-UX-002",
    "title": "UI/UX Design & Review Automation",
    "dept": "UX",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -985,7 +985,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research tools and processes to improve prototyping, design reviews, feedback collection and design handovers.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1030,7 +1030,7 @@
    "id": "RES-CRE-002",
    "title": "AI-Powered Creative Production Workflow",
    "dept": "CRE",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1039,7 +1039,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research AI tools to improve the internal production of images, videos, advertisements and other creative assets.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1084,7 +1084,7 @@
    "id": "RES-WEB-008",
    "title": "Website Performance & Quality Assurance Framework",
    "dept": "WEB",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1093,7 +1093,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Develop standardised testing for website speed, mobile responsiveness, functionality, accessibility and technical quality before delivery.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1138,7 +1138,7 @@
    "id": "RES-ADS-002",
    "title": "Paid Ads Reporting & Campaign Management Automation",
    "dept": "ADS",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1147,7 +1147,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research ways to automate campaign reporting, performance tracking, routine checks and internal campaign management activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1192,7 +1192,7 @@
    "id": "RES-SOC-003",
    "title": "Social Media Content Production & Reporting Automation",
    "dept": "SOC",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1201,7 +1201,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research ways to streamline content planning, approvals, scheduling, performance reporting and repetitive activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
@@ -1246,7 +1246,7 @@
    "id": "RES-SEO-003",
    "title": "SEO Research & Reporting Automation",
    "dept": "SEO",
-   "status": "open",
+   "status": "under-review",
    "state": "open",
    "month": "2026-12",
    "flags": [
@@ -1255,7 +1255,7 @@
     "imported"
    ],
    "created": "2026-12-05",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "objective": "Research ways to automate keyword research, website audits, competitor analysis, reporting and routine SEO activities.",
    "start": "2026-12-06",
    "due": "2026-12-31",
